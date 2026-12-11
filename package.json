@@ -1,0 +1,14 @@
+{
+  "name": "solana-narrative-pulse",
+  "version": "0.1.0",
+  "description": "Which Solana sectors are gaining or losing share of Solana token market cap, with DEX liquidity checks. Built on CoinGecko API data.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "snapshot": "node scripts/snapshot.mjs",
+    "test": "node --test test/*.test.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

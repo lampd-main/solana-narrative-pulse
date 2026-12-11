@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Narrative Pulse</title>
+<meta name="description" content="Which Solana sectors are gaining or losing share of Solana token market cap, checked against DEX liquidity. Built on CoinGecko API data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="viz-root">
+  <header class="top">
+    <div>
+      <h1>Solana Narrative Pulse</h1>
+      <p class="sub">Which Solana sectors are gaining share of Solana token market cap, and is there DEX liquidity behind the move?</p>
+    </div>
+    <div class="controls" role="group" aria-label="View options">
+      <div class="seg" role="radiogroup" aria-label="Time window">
+        <button type="button" data-win="7d" aria-pressed="true">7 days</button>
+        <button type="button" data-win="30d" aria-pressed="false">30 days</button>
+      </div>
+      <div class="seg" role="radiogroup" aria-label="Coin universe">
+        <button type="button" data-var="native" aria-pressed="true">Solana-native</button>
+        <button type="button" data-var="all" aria-pressed="false">All on Solana</button>
+      </div>
+    </div>
+  </header>
+
+  <p id="status" class="status">Loading data…</p>
+
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+  <section class="card">
+    <h2>Share of Solana token market cap: change over the window</h2>
+    <p class="hint">Percentage points. Blue = sector gained share, red = sector lost share. SOL and stablecoins are excluded from the total.</p>
+    <div id="bars" class="chart"></div>
+  </section>
+
+  <section class="card">
+    <h2>What the numbers say</h2>
+    <div id="notes" class="notes"></div>
+  </section>
+
+  <section class="card">
+    <h2>Sector table</h2>
+    <div class="table-wrap"><table id="table"></table></div>
+    <p class="hint"><b>Breadth</b> = share of coins in the sector that rose. <b>Depth</b> = DEX liquidity per $10k of market cap, for the top 15 tokens with a Solana mint. <b>Turnover</b> = 24h DEX volume ÷ DEX liquidity.</p>
+  </section>
+
+  <section class="card">
+    <div class="row-head">
+      <h2>Share of Solana token market cap over time</h2>
+      <label class="pick">Sector <select id="histSector"></select></label>
+    </div>
+    <div id="hist" class="chart"></div>
+  </section>
+
+  <footer class="foot">
+    <p id="meta"></p>
+    <p>Data: <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a> (coin markets, categories, and onchain DEX data from GeckoTerminal). Not financial advice. <a href="embed.html">Embed card</a> · <a href="data/latest.json">latest.json</a> · <a href="data/history.json">history.json</a></p>
+  </footer>
+</main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

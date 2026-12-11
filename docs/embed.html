@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Narrative Pulse: card</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { background: transparent; }
+  main { padding: 0; max-width: 420px; }
+  .card { margin: 0; }
+  .line { display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+  .line:last-child { border-bottom: 0; }
+  .up { color: var(--gain); font-weight: 600; } .down { color: var(--loss); font-weight: 600; }
+  .small { font-size: 12px; color: var(--text-secondary); margin-top: 8px; }
+</style>
+</head>
+<body>
+<main class="viz-root">
+  <div class="card" id="card"><p class="empty">Loading…</p></div>
+</main>
+<script type="module">
+  const p = new URLSearchParams(location.search);
+  const win = p.get('win') === '30d' ? '30d' : '7d';
+  const variant = p.get('universe') === 'all' ? 'all' : 'native';
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const pp = (x) => `${x >= 0 ? '+' : ''}${x.toFixed(2)} pp`;
+  try {
+    const d = await (await fetch('data/latest.json', { cache: 'no-store' })).json();
+    const rows = d.variants[variant].sectors.filter((s) => s.windows[win].shareChangePp !== null && s.windows[win].n >= 3)
+      .sort((a, b) => b.windows[win].shareChangePp - a.windows[win].shareChangePp);
+    const pick = [...rows.slice(0, 3), ...rows.slice(-2)].filter((v, i, a) => a.indexOf(v) === i);
+    document.getElementById('card').innerHTML =
+      `<h2>Solana narratives, last ${win}</h2><p class="hint">Change in share of Solana token market cap</p>` +
+      pick.map((s) => { const v = s.windows[win].shareChangePp;
+        return `<div class="line"><span>${v >= 0 ? '▲' : '▼'} ${esc(s.label)}</span><span class="${v >= 0 ? 'up' : 'down'}">${pp(v)}</span></div>`; }).join('') +
+      `<p class="small">${esc(d.generatedAt.slice(0, 16).replace('T', ' '))} UTC · Data: CoinGecko API · <a href="./" target="_top">Full dashboard</a></p>`;
+  } catch {
+    document.getElementById('card').innerHTML = '<p class="empty">No data yet.</p>';
+  }
+</script>
+</body>
+</html>
