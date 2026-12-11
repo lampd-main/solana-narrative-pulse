@@ -6,6 +6,7 @@ Solana Narrative Pulse is a free, static dashboard for the Long Tail hackathon (
 
 - **Live demo:** `https://lampd-main.github.io/solana-narrative-pulse/`
 - **Embed card:** `https://lampd-main.github.io/solana-narrative-pulse/embed.html?win=7d`
+- **Demo video (2:26):** [media/demo.mp4](media/demo.mp4)
 - **Raw data:** `docs/data/latest.json` (current snapshot) and `docs/data/history.json` (time series)
 
 ## What it shows
