@@ -4,8 +4,8 @@
 
 Solana Narrative Pulse is a free, static dashboard for the Long Tail hackathon (Analytics, Data & Media track). Every 6 hours a GitHub Action pulls data from the CoinGecko API, measures how nine Solana sectors (AI agents, DePIN, RWA, DeFi, payments, gaming, memes, liquid staked SOL and broad AI) moved against each other and against SOL, checks the moves against onchain DEX liquidity on Solana, and publishes the result to GitHub Pages.
 
-- **Live demo:** `https://<your-github-user>.github.io/solana-narrative-pulse/`
-- **Embed card:** `https://<your-github-user>.github.io/solana-narrative-pulse/embed.html?win=7d`
+- **Live demo:** `https://lampd-main.github.io/solana-narrative-pulse/`
+- **Embed card:** `https://lampd-main.github.io/solana-narrative-pulse/embed.html?win=7d`
 - **Raw data:** `docs/data/latest.json` (current snapshot) and `docs/data/history.json` (time series)
 
 ## What it shows
