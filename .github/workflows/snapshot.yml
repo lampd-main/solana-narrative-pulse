@@ -15,7 +15,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -26,7 +26,15 @@ jobs:
         env:
           CG_DEMO_API_KEY: ${{ secrets.CG_DEMO_API_KEY }}
           CG_PRO_API_KEY: ${{ secrets.CG_PRO_API_KEY }}
-        run: npm run snapshot
+        # Without an API key the public endpoints are shared with other users and can return 429.
+        # Try twice. If both fail, keep the last snapshot and pass, unless that snapshot is over 24 hours old.
+        run: |
+          if npm run snapshot; then exit 0; fi
+          echo "::warning::Snapshot failed (likely rate limit). Retrying in 15 minutes."
+          sleep 900
+          if npm run snapshot; then exit 0; fi
+          node -e "const d=require('./docs/data/latest.json'); const age=(Date.now()-Date.parse(d.generatedAt))/3.6e6; console.log('Last snapshot age: '+age.toFixed(1)+' h'); process.exit(age>24?1:0)" \
+            && echo "::warning::Snapshot failed twice; the site keeps the last snapshot."
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"

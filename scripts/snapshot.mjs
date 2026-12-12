@@ -47,19 +47,28 @@ function baseConfig(env) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Wait time before a retry: the server's Retry-After header when it sends one, else exponential backoff.
+export function retryDelayMs(res, attempt) {
+  const header = res.headers && typeof res.headers.get === 'function' ? res.headers.get('retry-after') : null;
+  const secs = header !== null && header !== undefined ? Number(header) : NaN;
+  if (Number.isFinite(secs) && secs >= 0) return Math.min(180000, Math.max(1000, secs * 1000));
+  return Math.min(120000, 5000 * 2 ** (attempt - 1));
+}
+
 export function makeClient(cfg, fetchImpl = globalThis.fetch, log = console.error) {
   let last = 0;
   let calls = 0;
+  const maxAttempts = cfg.plan === 'public' ? 8 : 5;
   async function get(url) {
-    for (let attempt = 1; attempt <= 5; attempt++) {
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
       const wait = last + cfg.gapMs - Date.now();
       if (wait > 0) await sleep(wait);
       last = Date.now();
       calls += 1;
       const res = await fetchImpl(url, { headers: { accept: 'application/json', ...cfg.headers } });
       if (res.status === 429 || res.status >= 500) {
-        const backoff = Math.min(60000, 5000 * 2 ** (attempt - 1));
-        log(`  ${res.status} on ${redact(url)}; retry ${attempt} in ${backoff / 1000}s`);
+        const backoff = retryDelayMs(res, attempt);
+        log(`  ${res.status} on ${redact(url)}; retry ${attempt} in ${Math.round(backoff / 1000)}s`);
         await sleep(cfg.gapMs === 0 ? 0 : backoff);
         continue;
       }

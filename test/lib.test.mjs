@@ -160,3 +160,13 @@ test('buildSnapshot runs end to end against a fake API', async () => {
   assert.equal(ai.onchain.dexLiquidityUsd, 3000);
   assert.ok(snap.variants.native.notes['7d'][0].includes('AI Agents'));
 });
+
+test('retryDelayMs uses Retry-After when present, else backoff', async () => {
+  const { retryDelayMs } = await import('../scripts/snapshot.mjs');
+  const withHeader = { headers: { get: (k) => (k === 'retry-after' ? '30' : null) } };
+  const without = { headers: { get: () => null } };
+  assert.equal(retryDelayMs(withHeader, 1), 30000);
+  assert.equal(retryDelayMs(without, 1), 5000);
+  assert.equal(retryDelayMs(without, 3), 20000);
+  assert.equal(retryDelayMs(without, 8), 120000);
+});
