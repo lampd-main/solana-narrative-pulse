@@ -1,145 +1,251 @@
 {
- "generatedAt": "2026-12-21T07:44:31.728Z",
+ "generatedAt": "2026-12-21T13:25:26.758Z",
  "source": "CoinGecko API (market data and onchain DEX data)",
  "plan": "public",
  "apiCalls": 28,
  "sol": {
-  "price": 59.04,
-  "marketCapUsd": 35181762810
+  "price": 57.71,
+  "marketCapUsd": 34387577023
  },
  "variants": {
   "native": {
    "totals": {
     "7d": {
      "n": 839,
-     "mcapNow": 9041909100.46,
-     "mcapThen": 8907312157.15018,
-     "returnPct": 1.5110837134159727,
-     "breadthPct": 54.350417163289634,
+     "mcapNow": 8886468039.089994,
+     "mcapThen": 8854226173.40659,
+     "returnPct": 0.3641409768844861,
+     "breadthPct": 50.05959475566151,
      "topMover": {
       "id": "pump-fun",
       "symbol": "pump",
       "name": "Pump.fun",
-      "deltaUsd": 113387093.48750365
+      "deltaUsd": 84663607.83842516
      }
     },
     "30d": {
-     "n": 815,
-     "mcapNow": 8932352575.46,
-     "mcapThen": 9353683904.426044,
-     "returnPct": -4.504442669552655,
-     "breadthPct": 28.711656441717793,
+     "n": 817,
+     "mcapNow": 8782190601.090002,
+     "mcapThen": 9706311135.80646,
+     "returnPct": -9.520821265530921,
+     "breadthPct": 23.011015911872704,
      "topMover": {
-      "id": "pump-fun",
-      "symbol": "pump",
-      "name": "Pump.fun",
-      "deltaUsd": 201438406.7419654
+      "id": "wrapped-solana",
+      "symbol": "wsol",
+      "name": "Wrapped SOL",
+      "deltaUsd": -157788749.2106197
      }
     }
    },
    "solReturnPct": {
-    "7d": 2.2745000000000015,
-    "30d": -9.380199999999995
+    "7d": 0.7668999999999926,
+    "30d": -16.194399999999998
    },
    "sectors": [
     {
      "id": "ai-agents",
      "label": "AI Agents",
-     "coinCount": 123,
-     "marketCapUsd": 66226091.20999998,
+     "coinCount": 124,
+     "marketCapUsd": 65373573.95999998,
      "windows": {
       "7d": {
-       "n": 122,
-       "mcapNow": 65806492.20999998,
-       "mcapThen": 71904929.31741308,
-       "returnPct": -8.481250402865292,
-       "breadthPct": 41.80327868852459,
+       "n": 123,
+       "mcapNow": 64969587.95999998,
+       "mcapThen": 70453514.75972576,
+       "returnPct": -7.783751908514624,
+       "breadthPct": 40.65040650406504,
        "topMover": {
-        "id": "ai-rig-complex",
-        "symbol": "arc",
-        "name": "AI Rig Complex",
-        "deltaUsd": -1986427.354539629
+        "id": "claudia-2",
+        "symbol": "claudia",
+        "name": "Claudia",
+        "deltaUsd": -2081328.808018636
        },
-       "shareNowPct": 0.727794224414976,
-       "shareThenPct": 0.8072573190296549,
-       "shareChangePp": -0.07946309461467893,
-       "vsSolPp": -10.755750402865294
+       "shareNowPct": 0.7311069783204114,
+       "shareThenPct": 0.7957049366022617,
+       "shareChangePp": -0.06459795828185033,
+       "vsSolPp": -8.550651908514617
       },
       "30d": {
-       "n": 122,
-       "mcapNow": 65806492.20999998,
-       "mcapThen": 69607813.80171576,
-       "returnPct": -5.461055855804053,
-       "breadthPct": 15.573770491803279,
+       "n": 123,
+       "mcapNow": 64969587.95999998,
+       "mcapThen": 69926476.76217207,
+       "returnPct": -7.08871522160488,
+       "breadthPct": 13.821138211382115,
        "topMover": {
         "id": "pippin",
         "symbol": "pippin",
         "name": "pippin",
-        "deltaUsd": -8583468.88832878
+        "deltaUsd": -7837719.216662057
        },
-       "shareNowPct": 0.7367207200350695,
-       "shareThenPct": 0.7441753913533279,
-       "shareChangePp": -0.007454671318258388,
-       "vsSolPp": 3.9191441441959416
+       "shareNowPct": 0.7397879516750214,
+       "shareThenPct": 0.7204227824947232,
+       "shareChangePp": 0.01936516918029818,
+       "vsSolPp": 9.10568477839512
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 7918779.289172066,
-      "dexVolume24hUsd": 1403398.2167451954,
-      "depthBps": 1266.7751060815053,
-      "turnover": 0.1772240601103968
+      "dexLiquidityUsd": 7849292.6377242915,
+      "dexVolume24hUsd": 1323687.2874111503,
+      "depthBps": 1271.7403988920137,
+      "turnover": 0.16863778030766868
      },
      "topCoins": [
       {
        "id": "ai-rig-complex",
        "symbol": "arc",
        "name": "AI Rig Complex",
-       "marketCapUsd": 25279438,
-       "r7d": -7.2854,
-       "r30d": -0.6566,
-       "dexLiquidityUsd": 1923375.8669135165
+       "marketCapUsd": 24932401,
+       "r7d": -4.7389,
+       "r30d": -2.8211,
+       "dexLiquidityUsd": 1899279.0630878527
       },
       {
        "id": "claudia-2",
        "symbol": "claudia",
        "name": "Claudia",
-       "marketCapUsd": 9889465,
-       "r7d": -15.2168,
-       "r30d": 79.7382,
-       "dexLiquidityUsd": 387179.6695270701
+       "marketCapUsd": 9617116,
+       "r7d": -17.7915,
+       "r30d": 59.3156,
+       "dexLiquidityUsd": 379004.40731506236
       },
       {
        "id": "pippin",
        "symbol": "pippin",
        "name": "pippin",
-       "marketCapUsd": 9289077,
-       "r7d": -4.4472,
-       "r30d": -48.026,
-       "dexLiquidityUsd": 1211603.3480185932
+       "marketCapUsd": 9295780,
+       "r7d": -3.2567,
+       "r30d": -45.745,
+       "dexLiquidityUsd": 1193133.9075069018
       },
       {
        "id": "ava-ai",
        "symbol": "ava",
        "name": "Ava AI",
-       "marketCapUsd": 6241761,
-       "r7d": -15.0539,
-       "r30d": 20.6871,
-       "dexLiquidityUsd": 725612.0771129964
+       "marketCapUsd": 6223615,
+       "r7d": -16.071,
+       "r30d": 19.0908,
+       "dexLiquidityUsd": 721347.9487395465
       },
       {
        "id": "swarms",
        "symbol": "swarms",
        "name": "Swarms",
-       "marketCapUsd": 5546029,
-       "r7d": -15.7881,
-       "r30d": 7.9147,
-       "dexLiquidityUsd": 827462.5216081653
+       "marketCapUsd": 5466301,
+       "r7d": -14.3414,
+       "r30d": 4.2254,
+       "dexLiquidityUsd": 818493.5110977486
       }
      ],
      "flags": {
       "7d": [],
+      "30d": []
+     }
+    },
+    {
+     "id": "artificial-intelligence",
+     "label": "AI (broad)",
+     "coinCount": 53,
+     "marketCapUsd": 415342043,
+     "windows": {
+      "7d": {
+       "n": 49,
+       "mcapNow": 412904247,
+       "mcapThen": 429538919.7058215,
+       "returnPct": -3.8726811338106737,
+       "breadthPct": 38.775510204081634,
+       "topMover": {
+        "id": "grass",
+        "symbol": "grass",
+        "name": "Grass",
+        "deltaUsd": -6946658.411532998
+       },
+       "shareNowPct": 4.646438215764773,
+       "shareThenPct": 4.851230489186386,
+       "shareChangePp": -0.20479227342161277,
+       "vsSolPp": -4.639581133810666
+      },
+      "30d": {
+       "n": 48,
+       "mcapNow": 412507110,
+       "mcapThen": 489247473.7635187,
+       "returnPct": -15.685387841289433,
+       "breadthPct": 39.58333333333333,
+       "topMover": {
+        "id": "grass",
+        "symbol": "grass",
+        "name": "Grass",
+        "deltaUsd": -43832921.23578954
+       },
+       "shareNowPct": 4.697086737662032,
+       "shareThenPct": 5.040508870138017,
+       "shareChangePp": -0.3434221324759843,
+       "vsSolPp": 0.5090121587105649
+      }
+     },
+     "onchain": {
+      "probed": 15,
+      "covered": 15,
+      "dexLiquidityUsd": 8454988.741167003,
+      "dexVolume24hUsd": 2676887.3572582295,
+      "depthBps": 212.37854163460165,
+      "turnover": 0.3166044851395924
+     },
+     "topCoins": [
+      {
+       "id": "grass",
+       "symbol": "grass",
+       "name": "Grass",
+       "marketCapUsd": 219491128,
+       "r7d": -3.0678,
+       "r30d": -16.646,
+       "dexLiquidityUsd": 236538.7899045875
+      },
+      {
+       "id": "io",
+       "symbol": "io",
+       "name": "io.net",
+       "marketCapUsd": 30095032,
+       "r7d": -5.7109,
+       "r30d": -28.8548,
+       "dexLiquidityUsd": 157496.15305934005
+      },
+      {
+       "id": "nosana",
+       "symbol": "nos",
+       "name": "Nosana",
+       "marketCapUsd": 28590756,
+       "r7d": -0.6718,
+       "r30d": -4.7062,
+       "dexLiquidityUsd": 448620.1214503473
+      },
+      {
+       "id": "ai-rig-complex",
+       "symbol": "arc",
+       "name": "AI Rig Complex",
+       "marketCapUsd": 24932401,
+       "r7d": -4.7389,
+       "r30d": -2.8211,
+       "dexLiquidityUsd": 1899279.0630878527
+      },
+      {
+       "id": "alchemist-ai",
+       "symbol": "alch",
+       "name": "Alchemist AI",
+       "marketCapUsd": 18646086,
+       "r7d": -9.1556,
+       "r30d": -35.9888,
+       "dexLiquidityUsd": 940347.6504695233
+      }
+     ],
+     "flags": {
+      "7d": [
+       {
+        "code": "rotation-out",
+        "text": "Losing share, most coins down"
+       }
+      ],
       "30d": [
        {
         "code": "rotation-out",
@@ -149,208 +255,103 @@
      }
     },
     {
-     "id": "artificial-intelligence",
-     "label": "AI (broad)",
-     "coinCount": 54,
-     "marketCapUsd": 422142492,
-     "windows": {
-      "7d": {
-       "n": 50,
-       "mcapNow": 419697278,
-       "mcapThen": 436494803.55455184,
-       "returnPct": -3.848276180555388,
-       "breadthPct": 46,
-       "topMover": {
-        "id": "grass",
-        "symbol": "grass",
-        "name": "Grass",
-        "deltaUsd": -7217480.623425871
-       },
-       "shareNowPct": 4.641688755515672,
-       "shareThenPct": 4.900409863868571,
-       "shareChangePp": -0.2587211083528995,
-       "vsSolPp": -6.122776180555389
-      },
-      "30d": {
-       "n": 49,
-       "mcapNow": 419249337,
-       "mcapThen": 477221308.0265724,
-       "returnPct": -12.14781696699604,
-       "breadthPct": 44.89795918367347,
-       "topMover": {
-        "id": "grass",
-        "symbol": "grass",
-        "name": "Grass",
-        "deltaUsd": -31895388.425706565
-       },
-       "shareNowPct": 4.693604886934386,
-       "shareThenPct": 5.101961033777903,
-       "shareChangePp": -0.4083561468435173,
-       "vsSolPp": -2.7676169669960444
-      }
-     },
-     "onchain": {
-      "probed": 15,
-      "covered": 15,
-      "dexLiquidityUsd": 8552326.961985338,
-      "dexVolume24hUsd": 2211519.1276510465,
-      "depthBps": 211.4963147071993,
-      "turnover": 0.25858683110235814
-     },
-     "topCoins": [
-      {
-       "id": "grass",
-       "symbol": "grass",
-       "name": "Grass",
-       "marketCapUsd": 222917097,
-       "r7d": -3.1362,
-       "r30d": -12.5172,
-       "dexLiquidityUsd": 240131.16333888483
-      },
-      {
-       "id": "io",
-       "symbol": "io",
-       "name": "io.net",
-       "marketCapUsd": 30968335,
-       "r7d": -4.1632,
-       "r30d": -24.5246,
-       "dexLiquidityUsd": 157264.94011320773
-      },
-      {
-       "id": "nosana",
-       "symbol": "nos",
-       "name": "Nosana",
-       "marketCapUsd": 29047810,
-       "r7d": -0.2931,
-       "r30d": -1.6218,
-       "dexLiquidityUsd": 451157.81205956783
-      },
-      {
-       "id": "ai-rig-complex",
-       "symbol": "arc",
-       "name": "AI Rig Complex",
-       "marketCapUsd": 25279438,
-       "r7d": -7.2854,
-       "r30d": -0.6566,
-       "dexLiquidityUsd": 1923375.8669135165
-      },
-      {
-       "id": "alchemist-ai",
-       "symbol": "alch",
-       "name": "Alchemist AI",
-       "marketCapUsd": 18893591,
-       "r7d": -8.2628,
-       "r30d": -33.3776,
-       "dexLiquidityUsd": 958370.0406363088
-      }
-     ],
-     "flags": {
-      "7d": [],
-      "30d": []
-     }
-    },
-    {
      "id": "depin",
      "label": "DePIN",
      "coinCount": 34,
-     "marketCapUsd": 491376091.71,
+     "marketCapUsd": 483724807.27,
      "windows": {
       "7d": {
        "n": 34,
-       "mcapNow": 491376091.71,
-       "mcapThen": 488948352.28220755,
-       "returnPct": 0.4965226728878003,
-       "breadthPct": 38.23529411764706,
+       "mcapNow": 483724807.27,
+       "mcapThen": 481230223.99481475,
+       "returnPct": 0.5183762679070947,
+       "breadthPct": 29.411764705882355,
        "topMover": {
         "id": "zebec-network",
         "symbol": "zbcn",
         "name": "Zebec Network",
-        "deltaUsd": 12603711.73529692
+        "deltaUsd": 13756263.131767243
        },
-       "shareNowPct": 5.434428573109651,
-       "shareThenPct": 5.489291760025647,
-       "shareChangePp": -0.054863186915995676,
-       "vsSolPp": -1.7779773271122012
+       "shareNowPct": 5.443386564180285,
+       "shareThenPct": 5.435034237550603,
+       "shareChangePp": 0.008352326629681883,
+       "vsSolPp": -0.2485237320928979
       },
       "30d": {
        "n": 34,
-       "mcapNow": 491376091.71,
-       "mcapThen": 566943321.7369987,
-       "returnPct": -13.328886174278608,
-       "breadthPct": 17.647058823529413,
+       "mcapNow": 483724807.27,
+       "mcapThen": 585436050.9237957,
+       "returnPct": -17.373587344561248,
+       "breadthPct": 11.76470588235294,
        "topMover": {
         "id": "grass",
         "symbol": "grass",
         "name": "Grass",
-        "deltaUsd": -31895388.425706565
+        "deltaUsd": -43832921.23578954
        },
-       "shareNowPct": 5.5010825822075775,
-       "shareThenPct": 6.061176831822682,
-       "shareChangePp": -0.5600942496151049,
-       "vsSolPp": -3.9486861742786132
+       "shareNowPct": 5.508019914871381,
+       "shareThenPct": 6.03149891583559,
+       "shareChangePp": -0.5234790009642083,
+       "vsSolPp": -1.1791873445612495
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 2321897.737691978,
-      "dexVolume24hUsd": 826066.5364475428,
-      "depthBps": 47.49551001287347,
-      "turnover": 0.3557721440689601
+      "dexLiquidityUsd": 2312309.3300526356,
+      "dexVolume24hUsd": 931294.8760446624,
+      "depthBps": 48.0481675887689,
+      "turnover": 0.40275531648850077
      },
      "topCoins": [
       {
        "id": "grass",
        "symbol": "grass",
        "name": "Grass",
-       "marketCapUsd": 222917097,
-       "r7d": -3.1362,
-       "r30d": -12.5172,
-       "dexLiquidityUsd": 240131.16333888483
+       "marketCapUsd": 219491128,
+       "r7d": -3.0678,
+       "r30d": -16.646,
+       "dexLiquidityUsd": 236538.7899045875
       },
       {
        "id": "zebec-network",
        "symbol": "zbcn",
        "name": "Zebec Network",
-       "marketCapUsd": 145453359,
-       "r7d": 9.4872,
-       "r30d": -5.0607,
-       "dexLiquidityUsd": 137954.3850971909
+       "marketCapUsd": 143705187,
+       "r7d": 10.5859,
+       "r30d": -9.7628,
+       "dexLiquidityUsd": 138076.12971745877
       },
       {
        "id": "helium",
        "symbol": "hnt",
        "name": "Helium",
-       "marketCapUsd": 36991534,
-       "r7d": -3.5937,
-       "r30d": -12.9064,
-       "dexLiquidityUsd": 192005.38750268755
+       "marketCapUsd": 36354244,
+       "r7d": -3.7661,
+       "r30d": -17.2927,
+       "dexLiquidityUsd": 189777.81928803204
       },
       {
        "id": "io",
        "symbol": "io",
        "name": "io.net",
-       "marketCapUsd": 30968335,
-       "r7d": -4.1632,
-       "r30d": -24.5246,
-       "dexLiquidityUsd": 157264.94011320773
+       "marketCapUsd": 30095032,
+       "r7d": -5.7109,
+       "r30d": -28.8548,
+       "dexLiquidityUsd": 157496.15305934005
       },
       {
        "id": "nosana",
        "symbol": "nos",
        "name": "Nosana",
-       "marketCapUsd": 29047810,
-       "r7d": -0.2931,
-       "r30d": -1.6218,
-       "dexLiquidityUsd": 451157.81205956783
+       "marketCapUsd": 28590756,
+       "r7d": -0.6718,
+       "r30d": -4.7062,
+       "dexLiquidityUsd": 448620.1214503473
       }
      ],
      "flags": {
       "7d": [
-       {
-        "code": "rotation-out",
-        "text": "Losing share, most coins down"
-       },
        {
         "code": "narrow",
         "text": "Up, but carried by a few coins"
@@ -368,69 +369,69 @@
      "id": "real-world-assets-rwa",
      "label": "RWA",
      "coinCount": 17,
-     "marketCapUsd": 385641833,
+     "marketCapUsd": 381256979,
      "windows": {
       "7d": {
        "n": 17,
-       "mcapNow": 385641833,
-       "mcapThen": 358594121.6576983,
-       "returnPct": 7.542709070987108,
+       "mcapNow": 381256979,
+       "mcapThen": 354460168.54518706,
+       "returnPct": 7.559893277937335,
        "breadthPct": 70.58823529411765,
        "topMover": {
         "id": "zebec-network",
         "symbol": "zbcn",
         "name": "Zebec Network",
-        "deltaUsd": 12603711.73529692
+        "deltaUsd": 13756263.131767243
        },
-       "shareNowPct": 4.26504877139697,
-       "shareThenPct": 4.025839841818538,
-       "shareChangePp": 0.23920892957843165,
-       "vsSolPp": 5.268209070987107
+       "shareNowPct": 4.290309460664442,
+       "shareThenPct": 4.003287939603325,
+       "shareChangePp": 0.2870215210611171,
+       "vsSolPp": 6.7929932779373425
       },
       "30d": {
        "n": 17,
-       "mcapNow": 385641833,
-       "mcapThen": 373271410.5608595,
-       "returnPct": 3.31405569490395,
-       "breadthPct": 64.70588235294117,
+       "mcapNow": 381256979,
+       "mcapThen": 388306329.1235789,
+       "returnPct": -1.815409534912693,
+       "breadthPct": 58.82352941176471,
        "topMover": {
         "id": "zebec-network",
         "symbol": "zbcn",
         "name": "Zebec Network",
-        "deltaUsd": -7753330.958742052
+        "deltaUsd": -15547523.633751929
        },
-       "shareNowPct": 4.317360177423809,
-       "shareThenPct": 3.990635287389092,
-       "shareChangePp": 0.32672489003471705,
-       "vsSolPp": 12.694255694903944
+       "shareNowPct": 4.341251474918801,
+       "shareThenPct": 4.000555140779712,
+       "shareChangePp": 0.3406963341390892,
+       "vsSolPp": 14.378990465087305
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 18746976.767103035,
-      "dexVolume24hUsd": 19717014.7847424,
-      "depthBps": 490.28634675405937,
-      "turnover": 1.0517437040484083
+      "dexLiquidityUsd": 18574550.674251158,
+      "dexVolume24hUsd": 21653538.586247288,
+      "depthBps": 491.3458432698451,
+      "turnover": 1.1657637897138666
      },
      "topCoins": [
       {
        "id": "zebec-network",
        "symbol": "zbcn",
        "name": "Zebec Network",
-       "marketCapUsd": 145453359,
-       "r7d": 9.4872,
-       "r30d": -5.0607,
-       "dexLiquidityUsd": 137954.3850971909
+       "marketCapUsd": 143705187,
+       "r7d": 10.5859,
+       "r30d": -9.7628,
+       "dexLiquidityUsd": 138076.12971745877
       },
       {
        "id": "collector-crypt",
        "symbol": "cards",
        "name": "Collector Crypt",
-       "marketCapUsd": 133240556,
-       "r7d": 7.1428,
-       "r30d": 5.5069,
-       "dexLiquidityUsd": 4176989.148130156
+       "marketCapUsd": 131438376,
+       "r7d": 6.6064,
+       "r30d": -2.6364,
+       "dexLiquidityUsd": 4144233.008607066
       },
       {
        "id": "obligate-trade-finance-yield",
@@ -445,19 +446,19 @@
        "id": "openai-republic-pre-ipo",
        "symbol": "preopai",
        "name": "OpenAI (Republic Pre-IPO)",
-       "marketCapUsd": 25845840,
-       "r7d": 9.8294,
-       "r30d": 24.8259,
+       "marketCapUsd": 25842917,
+       "r7d": 10.6476,
+       "r30d": 25.4796,
        "dexLiquidityUsd": 0
       },
       {
        "id": "spacex-backpack-securities",
        "symbol": "spcx",
        "name": "SpaceX (Backpack Securities)",
-       "marketCapUsd": 16340488,
-       "r7d": 8.0612,
-       "r30d": 21.7689,
-       "dexLiquidityUsd": 4048773.1456783293
+       "marketCapUsd": 16142401,
+       "r7d": 7.0776,
+       "r30d": 18.8791,
+       "dexLiquidityUsd": 3857307.317710322
       }
      ],
      "flags": {
@@ -467,108 +468,103 @@
         "text": "Gaining share with broad participation"
        }
       ],
-      "30d": [
-       {
-        "code": "rotation-in",
-        "text": "Gaining share with broad participation"
-       }
-      ]
+      "30d": []
      }
     },
     {
      "id": "decentralized-finance-defi",
      "label": "DeFi",
      "coinCount": 30,
-     "marketCapUsd": 3637764702,
+     "marketCapUsd": 3564275233,
      "windows": {
       "7d": {
        "n": 30,
-       "mcapNow": 3637764702,
-       "mcapThen": 3472316550.411897,
-       "returnPct": 4.764777323325453,
+       "mcapNow": 3564275233,
+       "mcapThen": 3453971569.527554,
+       "returnPct": 3.193531308873321,
        "breadthPct": 53.333333333333336,
        "topMover": {
         "id": "pump-fun",
         "symbol": "pump",
         "name": "Pump.fun",
-        "deltaUsd": 113387093.48750365
+        "deltaUsd": 84663607.83842516
        },
-       "shareNowPct": 40.23226358043051,
-       "shareThenPct": 38.982764824566736,
-       "shareChangePp": 1.249498755863776,
-       "vsSolPp": 2.4902773233254516
+       "shareNowPct": 40.10901988643167,
+       "shareThenPct": 39.009299083656316,
+       "shareChangePp": 1.0997208027753516,
+       "vsSolPp": 2.4266313088733282
       },
       "30d": {
        "n": 30,
-       "mcapNow": 3637764702,
-       "mcapThen": 3650358965.611949,
-       "returnPct": -0.3450143870943334,
-       "breadthPct": 30,
+       "mcapNow": 3564275233,
+       "mcapThen": 3789630094.595875,
+       "returnPct": -5.946618956748251,
+       "breadthPct": 23.333333333333332,
        "topMover": {
         "id": "pump-fun",
         "symbol": "pump",
         "name": "Pump.fun",
-        "deltaUsd": 201438406.7419654
+        "deltaUsd": 133724176.75499105
        },
-       "shareNowPct": 40.72571779123555,
-       "shareThenPct": 39.025896137933906,
-       "shareChangePp": 1.6998216533016475,
-       "vsSolPp": 9.03518561290566
+       "shareNowPct": 40.585263915333606,
+       "shareThenPct": 39.04294887700413,
+       "shareChangePp": 1.5423150383294768,
+       "vsSolPp": 10.247781043251747
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 36394712.96387566,
-      "dexVolume24hUsd": 15446207.47382762,
-      "depthBps": 101.61030907434278,
-      "turnover": 0.4244080036888621
+      "dexLiquidityUsd": 36037082.87276108,
+      "dexVolume24hUsd": 13904858.097429473,
+      "depthBps": 102.72449011381512,
+      "turnover": 0.385848603410116
      },
      "topCoins": [
       {
        "id": "pump-fun",
        "symbol": "pump",
        "name": "Pump.fun",
-       "marketCapUsd": 963856206,
-       "r7d": 13.3323,
-       "r30d": 26.421,
-       "dexLiquidityUsd": 15007555.423711834
+       "marketCapUsd": 938506117,
+       "r7d": 9.9156,
+       "r30d": 16.6162,
+       "dexLiquidityUsd": 14664944.502330603
       },
       {
        "id": "jupiter-perpetuals-liquidity-provider-token",
        "symbol": "jlp",
        "name": "Jupiter Perpetuals Liquidity Provider Token",
-       "marketCapUsd": 598724037,
-       "r7d": 1.0385,
-       "r30d": -5.1274,
-       "dexLiquidityUsd": 2803656.540003587
+       "marketCapUsd": 588219759,
+       "r7d": 0.1896,
+       "r30d": -9.52,
+       "dexLiquidityUsd": 2771453.875786211
       },
       {
        "id": "binance-staked-sol",
        "symbol": "bnsol",
        "name": "Binance Staked SOL",
-       "marketCapUsd": 508778000,
-       "r7d": 2.3477,
-       "r30d": -8.9307,
-       "dexLiquidityUsd": 170432.50357450303
+       "marketCapUsd": 497113548,
+       "r7d": 0.9883,
+       "r30d": -15.5293,
+       "dexLiquidityUsd": 170426.31533149764
       },
       {
        "id": "payfi-strategy-token-usdc",
        "symbol": "pstusdc",
        "name": "PayFi Strategy Token USDC",
-       "marketCapUsd": 433598232,
-       "r7d": 0.1634,
-       "r30d": 0.6972,
-       "dexLiquidityUsd": 1409941.508510897
+       "marketCapUsd": 433654080,
+       "r7d": 0.1496,
+       "r30d": 0.715,
+       "dexLiquidityUsd": 1409329.3493285459
       },
       {
        "id": "raydium",
        "symbol": "ray",
        "name": "Raydium",
-       "marketCapUsd": 338797877,
-       "r7d": 12.9057,
-       "r30d": 3.4552,
-       "dexLiquidityUsd": 6853293.364159462
+       "marketCapUsd": 327475511,
+       "r7d": 10.198,
+       "r30d": -4.3244,
+       "dexLiquidityUsd": 6735880.33598223
       }
      ],
      "flags": {
@@ -585,69 +581,69 @@
      "id": "payment-solutions",
      "label": "Payments",
      "coinCount": 18,
-     "marketCapUsd": 312702372.24999994,
+     "marketCapUsd": 309101557.66999996,
      "windows": {
       "7d": {
        "n": 18,
-       "mcapNow": 312702372.24999994,
-       "mcapThen": 300391775.38730013,
-       "returnPct": 4.098180400188234,
-       "breadthPct": 50,
+       "mcapNow": 309101557.66999996,
+       "mcapThen": 297385934.60238826,
+       "returnPct": 3.9395350298849108,
+       "breadthPct": 38.88888888888889,
        "topMover": {
         "id": "zebec-network",
         "symbol": "zbcn",
         "name": "Zebec Network",
-        "deltaUsd": 12603711.73529692
+        "deltaUsd": 13756263.131767243
        },
-       "shareNowPct": 3.4583666875626022,
-       "shareThenPct": 3.3724177404759095,
-       "shareChangePp": 0.08594894708669276,
-       "vsSolPp": 1.8236804001882323
+       "shareNowPct": 3.4783398343449514,
+       "shareThenPct": 3.358689159032082,
+       "shareChangePp": 0.11965067531286921,
+       "vsSolPp": 3.172635029884918
       },
       "30d": {
        "n": 18,
-       "mcapNow": 312702372.24999994,
-       "mcapThen": 311494987.71371883,
-       "returnPct": 0.38760961938519856,
+       "mcapNow": 309101557.66999996,
+       "mcapThen": 317946589.537071,
+       "returnPct": -2.781923806746711,
        "breadthPct": 11.11111111111111,
        "topMover": {
         "id": "ozapay",
         "symbol": "oza",
         "name": "Ozapay",
-        "deltaUsd": 23296444.6562611
+        "deltaUsd": 19481389.583965197
        },
-       "shareNowPct": 3.5007840275930486,
-       "shareThenPct": 3.330185100293194,
-       "shareChangePp": 0.1705989272998547,
-       "vsSolPp": 9.767809619385194
+       "shareNowPct": 3.519640733277137,
+       "shareThenPct": 3.275668635473368,
+       "shareChangePp": 0.24397209780376894,
+       "vsSolPp": 13.412476193253287
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 2392422.9404729335,
-      "dexVolume24hUsd": 193961.02424865562,
-      "depthBps": 76.50931886008647,
-      "turnover": 0.08107304982216626
+      "dexLiquidityUsd": 2429310.0896454644,
+      "dexVolume24hUsd": 209487.3247466008,
+      "depthBps": 78.59400165869177,
+      "turnover": 0.08623325842160132
      },
      "topCoins": [
       {
        "id": "zebec-network",
        "symbol": "zbcn",
        "name": "Zebec Network",
-       "marketCapUsd": 145453359,
-       "r7d": 9.4872,
-       "r30d": -5.0607,
-       "dexLiquidityUsd": 137954.3850971909
+       "marketCapUsd": 143705187,
+       "r7d": 10.5859,
+       "r30d": -9.7628,
+       "dexLiquidityUsd": 138076.12971745877
       },
       {
        "id": "ozapay",
        "symbol": "oza",
        "name": "Ozapay",
-       "marketCapUsd": 93261831,
-       "r7d": 8.8058,
-       "r30d": 33.2971,
-       "dexLiquidityUsd": 23485.27416534423
+       "marketCapUsd": 90990572,
+       "r7d": 6.2824,
+       "r30d": 27.2432,
+       "dexLiquidityUsd": 23262.881295433745
       },
       {
        "id": "swop-2",
@@ -662,28 +658,29 @@
        "id": "credible-finance",
        "symbol": "cred",
        "name": "Credible Finance",
-       "marketCapUsd": 14632077,
-       "r7d": -2.6056,
-       "r30d": -3.2032,
-       "dexLiquidityUsd": 1420556.8582526606
+       "marketCapUsd": 15244962,
+       "r7d": 1.3919,
+       "r30d": 10.1076,
+       "dexLiquidityUsd": 1457822.990587298
       },
       {
        "id": "avici",
        "symbol": "avici",
        "name": "Avici",
-       "marketCapUsd": 2420266,
-       "r7d": -4.8978,
-       "r30d": -19.1666,
-       "dexLiquidityUsd": 610382.7163454845
+       "marketCapUsd": 2297963,
+       "r7d": -10.2192,
+       "r30d": -23.3129,
+       "dexLiquidityUsd": 610437.5460205934
       }
      ],
      "flags": {
-      "7d": [],
-      "30d": [
+      "7d": [
        {
         "code": "narrow",
         "text": "Up, but carried by a few coins"
-       },
+       }
+      ],
+      "30d": [
        {
         "code": "thin-liquidity",
         "text": "Outperforming SOL on thinner-than-median DEX liquidity"
@@ -695,202 +692,197 @@
      "id": "gaming",
      "label": "Gaming",
      "coinCount": 73,
-     "marketCapUsd": 99723732.24000001,
+     "marketCapUsd": 99078146.13999999,
      "windows": {
       "7d": {
        "n": 73,
-       "mcapNow": 99723732.24000001,
-       "mcapThen": 104601429.7052961,
-       "returnPct": -4.663126956331764,
-       "breadthPct": 53.42465753424658,
+       "mcapNow": 99078146.13999999,
+       "mcapThen": 101869317.23420627,
+       "returnPct": -2.7399526864297585,
+       "breadthPct": 45.20547945205479,
        "topMover": {
         "id": "infinity-gaming",
         "symbol": "$inf8",
         "name": "Infinity Gaming",
-        "deltaUsd": -6996070.823030837
+        "deltaUsd": -4798932.604263835
        },
-       "shareNowPct": 1.1029057152866828,
-       "shareThenPct": 1.1743321426242959,
-       "shareChangePp": -0.07142642733761306,
-       "vsSolPp": -6.937626956331766
+       "shareNowPct": 1.1149327911176052,
+       "shareThenPct": 1.1505163211232148,
+       "shareChangePp": -0.03558353000560954,
+       "vsSolPp": -3.506852686429751
       },
       "30d": {
-       "n": 72,
-       "mcapNow": 94287664.24000001,
-       "mcapThen": 102723154.80964577,
-       "returnPct": -8.211868672917422,
-       "breadthPct": 19.444444444444446,
+       "n": 73,
+       "mcapNow": 99078146.13999999,
+       "mcapThen": 104655855.4924075,
+       "returnPct": -5.329572173639308,
+       "breadthPct": 16.43835616438356,
        "topMover": {
         "id": "infinity-gaming",
         "symbol": "$inf8",
         "name": "Infinity Gaming",
-        "deltaUsd": -4168120.684661567
+        "deltaUsd": -5489349.554403223
        },
-       "shareNowPct": 1.0555748157438174,
-       "shareThenPct": 1.0982106714236781,
-       "shareChangePp": -0.042635855679860724,
-       "vsSolPp": 1.1683313270825728
+       "shareNowPct": 1.1281712119491336,
+       "shareThenPct": 1.0782248171123772,
+       "shareChangePp": 0.04994639483675645,
+       "vsSolPp": 10.86482782636069
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 1313891.8063678418,
-      "dexVolume24hUsd": 149238.3070095531,
-      "depthBps": 139.54454182685387,
-      "turnover": 0.11358492859629861
+      "dexLiquidityUsd": 1299768.4127440355,
+      "dexVolume24hUsd": 143563.5695100677,
+      "depthBps": 138.62682671589616,
+      "turnover": 0.11045319158586123
      },
      "topCoins": [
       {
        "id": "infinity-gaming",
        "symbol": "$inf8",
        "name": "Infinity Gaming",
-       "marketCapUsd": 35979449,
-       "r7d": -16.2792,
-       "r30d": -10.382,
+       "marketCapUsd": 35975379,
+       "r7d": -11.7695,
+       "r30d": -13.2386,
        "dexLiquidityUsd": 4666.456833018084
       },
       {
        "id": "zylo-ecosystem",
        "symbol": "zylo",
        "name": "Zylo Ecosystem",
-       "marketCapUsd": 20163109,
-       "r7d": -0.1411,
-       "r30d": 19.3281,
-       "dexLiquidityUsd": 33784.14818476308
+       "marketCapUsd": 20350401,
+       "r7d": 0.6964,
+       "r30d": 18.6946,
+       "dexLiquidityUsd": 33554.4327361946
       },
       {
        "id": "idlemine",
        "symbol": "idle",
        "name": "IdleMine",
-       "marketCapUsd": 10489883,
-       "r7d": 3.1084,
-       "r30d": -8.1101,
-       "dexLiquidityUsd": 156164.36916357584
+       "marketCapUsd": 10326600,
+       "r7d": 2.4705,
+       "r30d": -12.3734,
+       "dexLiquidityUsd": 154087.4756715285
       },
       {
        "id": "verse-world",
        "symbol": "verse",
        "name": "Verse World",
-       "marketCapUsd": 10194300,
-       "r7d": -2.4871,
-       "r30d": -20.0036,
-       "dexLiquidityUsd": 199704.7057410089
+       "marketCapUsd": 10203140,
+       "r7d": -2.7774,
+       "r30d": -17.9028,
+       "dexLiquidityUsd": 195035.9810933536
       },
       {
        "id": "crypto-of-thrones",
        "symbol": "cot",
        "name": "Crypto of Thrones",
-       "marketCapUsd": 5436068,
-       "r7d": 36.0623,
-       "r30d": null,
-       "dexLiquidityUsd": 70852.5571880293
+       "marketCapUsd": 5268226,
+       "r7d": 33.7403,
+       "r30d": 523.664,
+       "dexLiquidityUsd": 69460.7530072496
       }
      ],
      "flags": {
       "7d": [],
-      "30d": [
-       {
-        "code": "rotation-out",
-        "text": "Losing share, most coins down"
-       }
-      ]
+      "30d": []
      }
     },
     {
      "id": "solana-meme-coins",
      "label": "Memes",
      "coinCount": 470,
-     "marketCapUsd": 969932109,
+     "marketCapUsd": 954160628,
      "windows": {
       "7d": {
        "n": 465,
-       "mcapNow": 968847870,
-       "mcapThen": 987675872.8938575,
-       "returnPct": -1.906293695186867,
-       "breadthPct": 57.634408602150536,
+       "mcapNow": 952908281,
+       "mcapThen": 1002215401.1166259,
+       "returnPct": -4.919812653217059,
+       "breadthPct": 53.97849462365591,
        "topMover": {
         "id": "official-trump",
         "symbol": "trump",
         "name": "Official Trump",
-        "deltaUsd": -8642224.312320292
+        "deltaUsd": -34494275.28949946
        },
-       "shareNowPct": 10.715080844494562,
-       "shareThenPct": 11.088371615010919,
-       "shareChangePp": -0.3732907705163573,
-       "vsSolPp": -4.1807936951868685
+       "shareNowPct": 10.72313856088072,
+       "shareThenPct": 11.31906257518868,
+       "shareChangePp": -0.5959240143079594,
+       "vsSolPp": -5.686712653217052
       },
       "30d": {
-       "n": 449,
-       "mcapNow": 962001250,
-       "mcapThen": 1011153334.9947417,
-       "returnPct": -4.860992224784311,
-       "breadthPct": 34.74387527839644,
+       "n": 450,
+       "mcapNow": 946260458,
+       "mcapThen": 1048550542.4999421,
+       "returnPct": -9.755379483764626,
+       "breadthPct": 26.444444444444443,
        "topMover": {
         "id": "official-trump",
         "symbol": "trump",
         "name": "Official Trump",
-        "deltaUsd": -28500146.263278127
+        "deltaUsd": -43775393.96146655
        },
-       "shareNowPct": 10.769853091591147,
-       "shareThenPct": 10.810214941262625,
-       "shareChangePp": -0.04036184967147882,
-       "vsSolPp": 4.519207775215684
+       "shareNowPct": 10.774765670453052,
+       "shareThenPct": 10.802770772841315,
+       "shareChangePp": -0.02800510238826348,
+       "vsSolPp": 6.439020516235372
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 33124399.383061964,
-      "dexVolume24hUsd": 5139124.707711109,
-      "depthBps": 504.6788744378939,
-      "turnover": 0.15514620048745642
+      "dexLiquidityUsd": 32690380.68286854,
+      "dexVolume24hUsd": 4793365.890143346,
+      "depthBps": 505.5764062124001,
+      "turnover": 0.14662924658614696
      },
      "topCoins": [
       {
        "id": "official-trump",
        "symbol": "trump",
        "name": "Official Trump",
-       "marketCapUsd": 272890965,
-       "r7d": -3.0697,
-       "r30d": -9.4562,
-       "dexLiquidityUsd": 4279365.661548665
+       "marketCapUsd": 271550222,
+       "r7d": -11.271,
+       "r30d": -13.8826,
+       "dexLiquidityUsd": 4278747.011210142
       },
       {
        "id": "fartcoin",
        "symbol": "fartcoin",
        "name": "Fartcoin",
-       "marketCapUsd": 66003895,
-       "r7d": 13.7345,
-       "r30d": -9.275,
-       "dexLiquidityUsd": 4480761.518095841
+       "marketCapUsd": 64693265,
+       "r7d": 11.7124,
+       "r30d": -14.293,
+       "dexLiquidityUsd": 4429166.867864871
       },
       {
        "id": "comedian",
        "symbol": "ban",
        "name": "Comedian",
-       "marketCapUsd": 45551061,
-       "r7d": -12.1928,
-       "r30d": 11.3424,
-       "dexLiquidityUsd": 966187.8835285963
+       "marketCapUsd": 45144958,
+       "r7d": -11.7948,
+       "r30d": 9.382,
+       "dexLiquidityUsd": 946229.9112402275
       },
       {
        "id": "melania-meme",
        "symbol": "melania",
        "name": "Melania Meme",
-       "marketCapUsd": 42375501,
-       "r7d": -4.7085,
-       "r30d": 1.1542,
-       "dexLiquidityUsd": 4925746.078282505
+       "marketCapUsd": 41418904,
+       "r7d": -7.0521,
+       "r30d": -2.6358,
+       "dexLiquidityUsd": 4863910.148600418
       },
       {
        "id": "book-of-meme",
        "symbol": "bome",
        "name": "BOOK OF MEME",
-       "marketCapUsd": 29539442,
-       "r7d": 2.8167,
-       "r30d": 1.451,
-       "dexLiquidityUsd": 4222873.1454306245
+       "marketCapUsd": 29145470,
+       "r7d": 3.3276,
+       "r30d": -3.488,
+       "dexLiquidityUsd": 4137954.668025731
       }
      ],
      "flags": {
@@ -907,13 +899,13 @@
      "id": "liquid-staked-sol",
      "label": "Liquid staked SOL",
      "coinCount": 26,
-     "marketCapUsd": 2037707512.66,
+     "marketCapUsd": 2002618741.66,
      "windows": {
       "7d": {
        "n": 26,
-       "mcapNow": 2037707512.66,
-       "mcapThen": 2035955733.0963016,
-       "returnPct": 0.08604212435574521,
+       "mcapNow": 2002618741.66,
+       "mcapThen": 2021881968.8548954,
+       "returnPct": -0.9527374738796057,
        "breadthPct": 80.76923076923077,
        "topMover": {
         "id": "drift-staked-sol",
@@ -921,46 +913,46 @@
         "name": "Drift Staked SOL",
         "deltaUsd": -18629039.98173392
        },
-       "shareNowPct": 22.536253019357755,
-       "shareThenPct": 22.857127909927076,
-       "shareChangePp": -0.3208748905693213,
-       "vsSolPp": -2.1884578756442563
+       "shareNowPct": 22.535598314772933,
+       "shareThenPct": 22.83521935465754,
+       "shareChangePp": -0.299621039884606,
+       "vsSolPp": -1.7196374738795983
       },
       "30d": {
        "n": 26,
-       "mcapNow": 2037707512.66,
-       "mcapThen": 2216171433.748146,
-       "returnPct": -8.052803062546253,
+       "mcapNow": 2002618741.66,
+       "mcapThen": 2306592578.144203,
+       "returnPct": -13.178479778547148,
        "breadthPct": 0,
        "topMover": {
         "id": "binance-staked-sol",
         "symbol": "bnsol",
         "name": "Binance Staked SOL",
-        "deltaUsd": -49893253.64969313
+        "deltaUsd": -91390569.99594414
        },
-       "shareNowPct": 22.812663242360447,
-       "shareThenPct": 23.693033209081204,
-       "shareChangePp": -0.8803699667207567,
-       "vsSolPp": 1.3273969374537415
+       "shareNowPct": 22.80318012468831,
+       "shareThenPct": 23.763843399118045,
+       "shareChangePp": -0.9606632744297343,
+       "vsSolPp": 3.01592022145285
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 6970407.071130242,
-      "dexVolume24hUsd": 3244392.09426252,
-      "depthBps": 34.78794817999724,
-      "turnover": 0.4654523130650454
+      "dexLiquidityUsd": 7371665.390720506,
+      "dexVolume24hUsd": 3830274.7604158777,
+      "depthBps": 37.43607402816355,
+      "turnover": 0.5195942242898666
      },
      "topCoins": [
       {
        "id": "binance-staked-sol",
        "symbol": "bnsol",
        "name": "Binance Staked SOL",
-       "marketCapUsd": 508778000,
-       "r7d": 2.3477,
-       "r30d": -8.9307,
-       "dexLiquidityUsd": 170432.50357450303
+       "marketCapUsd": 497113548,
+       "r7d": 0.9883,
+       "r30d": -15.5293,
+       "dexLiquidityUsd": 170426.31533149764
       },
       {
        "id": "drift-staked-sol",
@@ -975,10 +967,10 @@
        "id": "jupiter-staked-sol",
        "symbol": "jupsol",
        "name": "Jupiter Staked SOL",
-       "marketCapUsd": 285286204,
-       "r7d": 2.4118,
-       "r30d": -8.9291,
-       "dexLiquidityUsd": 1291844.4957152077
+       "marketCapUsd": 278430859,
+       "r7d": 1.0398,
+       "r30d": -15.7067,
+       "dexLiquidityUsd": 1263155.2416095922
       },
       {
        "id": "dfdv-staked-sol",
@@ -993,10 +985,10 @@
        "id": "msol",
        "symbol": "msol",
        "name": "Marinade Staked SOL",
-       "marketCapUsd": 127780618,
-       "r7d": 2.3833,
-       "r30d": -8.9833,
-       "dexLiquidityUsd": 1835937.1558340765
+       "marketCapUsd": 124709517,
+       "r7d": 0.924,
+       "r30d": -15.7856,
+       "dexLiquidityUsd": 2036125.9039773268
       }
      ],
      "flags": {
@@ -1010,18 +1002,17 @@
      }
     }
    ],
-   "medianDepthBps": 139.54454182685387,
+   "medianDepthBps": 138.62682671589616,
    "notes": {
     "7d": [
-     "Solana narratives, last 7d: DeFi gained the most share of Solana token market cap (+1.25 pp), while Memes lost the most (-0.37 pp). SOL itself moved +2.3%.",
+     "Solana narratives, last 7d: DeFi gained the most share of Solana token market cap (+1.10 pp), while Memes lost the most (-0.60 pp). SOL itself moved +0.8%.",
      "DeFi: 53% of its 30 coins rose. The biggest contributor was PUMP.",
-     "Narrow moves: DePIN rose, but fewer than 40% of their coins did."
+     "Narrow moves: DePIN, Payments rose, but fewer than 40% of their coins did."
     ],
     "30d": [
-     "Solana narratives, last 30d: DeFi gained the most share of Solana token market cap (+1.70 pp), while Liquid staked SOL lost the most (-0.88 pp). SOL itself moved -9.4%.",
-     "DeFi: 30% of its 30 coins rose. The biggest contributor was PUMP.",
-     "Watch: DeFi, Payments outperformed SOL, but their tokens have less DEX liquidity per dollar of market cap than the median sector.",
-     "Narrow moves: Payments rose, but fewer than 40% of their coins did."
+     "Solana narratives, last 30d: DeFi gained the most share of Solana token market cap (+1.54 pp), while Liquid staked SOL lost the most (-0.96 pp). SOL itself moved -16.2%.",
+     "DeFi: 23% of its 30 coins rose. The biggest contributor was PUMP.",
+     "Watch: DeFi, Payments outperformed SOL, but their tokens have less DEX liquidity per dollar of market cap than the median sector."
     ]
    },
    "universeSize": 848
@@ -1029,95 +1020,95 @@
   "all": {
    "totals": {
     "7d": {
-     "n": 1238,
-     "mcapNow": 59531668383.720024,
-     "mcapThen": 58463468610.05591,
-     "returnPct": 1.827123499614558,
-     "breadthPct": 55.00807754442649,
+     "n": 1239,
+     "mcapNow": 58701135187.39001,
+     "mcapThen": 57974194473.27073,
+     "returnPct": 1.253903949376034,
+     "breadthPct": 51.57384987893463,
      "topMover": {
       "id": "chainlink",
       "symbol": "link",
       "name": "Chainlink",
-      "deltaUsd": 424309780.99470043
+      "deltaUsd": 425178438.25590706
      }
     },
     "30d": {
-     "n": 1214,
-     "mcapNow": 59422111858.720024,
-     "mcapThen": 62796281879.32866,
-     "returnPct": -5.373200322739724,
-     "breadthPct": 35.83196046128501,
+     "n": 1217,
+     "mcapNow": 58596857749.39001,
+     "mcapThen": 64568696822.21461,
+     "returnPct": -9.248814621840118,
+     "breadthPct": 30.977814297452756,
      "topMover": {
       "id": "wrapped-bitcoin",
       "symbol": "wbtc",
       "name": "Wrapped Bitcoin",
-      "deltaUsd": -1177933661.1130037
+      "deltaUsd": -1546158503.8867903
      }
     }
    },
    "solReturnPct": {
-    "7d": 2.2745000000000015,
-    "30d": -9.380199999999995
+    "7d": 0.7668999999999926,
+    "30d": -16.194399999999998
    },
    "sectors": [
     {
      "id": "ai-agents",
      "label": "AI Agents",
-     "coinCount": 150,
-     "marketCapUsd": 397879845.78999996,
+     "coinCount": 151,
+     "marketCapUsd": 390544663.54,
      "windows": {
       "7d": {
-       "n": 149,
-       "mcapNow": 397460246.78999996,
-       "mcapThen": 380626056.8482858,
-       "returnPct": 4.422763402250229,
-       "breadthPct": 46.308724832214764,
+       "n": 150,
+       "mcapNow": 390140677.54,
+       "mcapThen": 377032156.6590293,
+       "returnPct": 3.476764686897904,
+       "breadthPct": 44,
        "topMover": {
         "id": "virtual-protocol",
         "symbol": "virtual",
         "name": "Virtuals Protocol",
-        "deltaUsd": 22333408.387869358
+        "deltaUsd": 20653414.0263274
        },
-       "shareNowPct": 0.6676450661992407,
-       "shareThenPct": 0.6510493918638568,
-       "shareChangePp": 0.016595674335383892,
-       "vsSolPp": 2.148263402250228
+       "shareNowPct": 0.6646220320860317,
+       "shareThenPct": 0.6503447957916202,
+       "shareChangePp": 0.014277236294411466,
+       "vsSolPp": 2.7098646868979115
       },
       "30d": {
-       "n": 149,
-       "mcapNow": 397460246.78999996,
-       "mcapThen": 456016195.40926135,
-       "returnPct": -12.840760746821523,
-       "breadthPct": 17.449664429530202,
+       "n": 150,
+       "mcapNow": 390140677.54,
+       "mcapThen": 467907562.2451936,
+       "returnPct": -16.62013845898094,
+       "breadthPct": 15.333333333333332,
        "topMover": {
         "id": "virtual-protocol",
         "symbol": "virtual",
         "name": "Virtuals Protocol",
-        "deltaUsd": -36430222.80104551
+        "deltaUsd": -48465098.144657195
        },
-       "shareNowPct": 0.6688760031534857,
-       "shareThenPct": 0.7261834327795977,
-       "shareChangePp": -0.057307429626112016,
-       "vsSolPp": -3.4605607468215283
+       "shareNowPct": 0.6658047761000655,
+       "shareThenPct": 0.7246662628696756,
+       "shareChangePp": -0.058861486769610116,
+       "vsSolPp": -0.4257384589809412
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 6857550.42255286,
-      "dexVolume24hUsd": 1252642.5557577373,
-      "depthBps": 183.6458297124626,
-      "turnover": 0.18266618232045256
+      "dexLiquidityUsd": 6785049.115800336,
+      "dexVolume24hUsd": 1206610.0114678782,
+      "depthBps": 185.14894966362434,
+      "turnover": 0.17783364436641247
      },
      "topCoins": [
       {
        "id": "virtual-protocol",
        "symbol": "virtual",
        "name": "Virtuals Protocol",
-       "marketCapUsd": 196230335,
-       "r7d": 12.8429,
-       "r30d": -15.6581,
-       "dexLiquidityUsd": 1446751.9997829562
+       "marketCapUsd": 192314587,
+       "r7d": 12.0315,
+       "r30d": -20.1284,
+       "dexLiquidityUsd": 1440500.3012527537
       },
       {
        "id": "cortex-2",
@@ -1132,27 +1123,27 @@
        "id": "holoworld",
        "symbol": "holo",
        "name": "Holoworld",
-       "marketCapUsd": 27727288,
-       "r7d": -2.2746,
-       "r30d": -17.607,
-       "dexLiquidityUsd": 31407.70264466747
+       "marketCapUsd": 27797431,
+       "r7d": -0.6747,
+       "r30d": -20.9785,
+       "dexLiquidityUsd": 30746.691683934936
       },
       {
        "id": "ai-rig-complex",
        "symbol": "arc",
        "name": "AI Rig Complex",
-       "marketCapUsd": 25279438,
-       "r7d": -7.2854,
-       "r30d": -0.6566,
-       "dexLiquidityUsd": 1923375.8669135165
+       "marketCapUsd": 24932401,
+       "r7d": -4.7389,
+       "r30d": -2.8211,
+       "dexLiquidityUsd": 1899279.0630878527
       },
       {
        "id": "alethea-artificial-liquid-intelligence-token",
        "symbol": "ali",
        "name": "Artificial Liquid Intelligence",
-       "marketCapUsd": 14579610,
-       "r7d": 63.3367,
-       "r30d": 85.2774,
+       "marketCapUsd": 12812519,
+       "r7d": 32.5941,
+       "r30d": 61.7334,
        "dexLiquidityUsd": 14157.290937309972
       }
      ],
@@ -1169,97 +1160,97 @@
     {
      "id": "artificial-intelligence",
      "label": "AI (broad)",
-     "coinCount": 87,
-     "marketCapUsd": 1492921639,
+     "coinCount": 86,
+     "marketCapUsd": 1467061887,
      "windows": {
       "7d": {
-       "n": 83,
-       "mcapNow": 1490476425,
-       "mcapThen": 1503965542.8757503,
-       "returnPct": -0.8969033858287512,
-       "breadthPct": 49.39759036144578,
+       "n": 82,
+       "mcapNow": 1464624091,
+       "mcapThen": 1486008178.0704117,
+       "returnPct": -1.4390288953980757,
+       "breadthPct": 42.68292682926829,
        "topMover": {
         "id": "virtual-protocol",
         "symbol": "virtual",
         "name": "Virtuals Protocol",
-        "deltaUsd": 22333408.387869358
+        "deltaUsd": 20653414.0263274
        },
-       "shareNowPct": 2.5036698373593658,
-       "shareThenPct": 2.572487706651506,
-       "shareChangePp": -0.06881786929214018,
-       "vsSolPp": -3.1714033858287527
+       "shareNowPct": 2.495052414786394,
+       "shareThenPct": 2.5632235024076833,
+       "shareChangePp": -0.06817108762128932,
+       "vsSolPp": -2.2059288953980682
       },
       "30d": {
-       "n": 82,
-       "mcapNow": 1490028484,
-       "mcapThen": 1707847809.3225536,
-       "returnPct": -12.754024341838477,
-       "breadthPct": 39.02439024390244,
+       "n": 81,
+       "mcapNow": 1464226954,
+       "mcapThen": 1750125523.9527524,
+       "returnPct": -16.335889399923442,
+       "breadthPct": 33.33333333333333,
        "topMover": {
         "id": "render-token",
         "symbol": "render",
         "name": "Render",
-        "deltaUsd": -90950791.27874291
+        "deltaUsd": -115317482.29407692
        },
-       "shareNowPct": 2.5075320236726704,
-       "shareThenPct": 2.7196639008093,
-       "shareChangePp": -0.21213187713662984,
-       "vsSolPp": -3.373824341838482
+       "shareNowPct": 2.498814800381071,
+       "shareThenPct": 2.7104860560707933,
+       "shareChangePp": -0.21167125568972223,
+       "vsSolPp": -0.14148939992344367
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 6237522.643065153,
-      "dexVolume24hUsd": 568537.7222033145,
-      "depthBps": 47.339158605806034,
-      "turnover": 0.09114800133598104
+      "dexLiquidityUsd": 6162056.138369563,
+      "dexVolume24hUsd": 637075.5693331683,
+      "depthBps": 47.60240076426389,
+      "turnover": 0.10338684929633472
      },
      "topCoins": [
       {
        "id": "render-token",
        "symbol": "render",
        "name": "Render",
-       "marketCapUsd": 580020218,
-       "r7d": -2.3805,
-       "r30d": -13.5551,
-       "dexLiquidityUsd": 374442.6862737343
+       "marketCapUsd": 569433137,
+       "r7d": -3.3053,
+       "r30d": -16.8408,
+       "dexLiquidityUsd": 364112.97015803994
       },
       {
        "id": "grass",
        "symbol": "grass",
        "name": "Grass",
-       "marketCapUsd": 222917097,
-       "r7d": -3.1362,
-       "r30d": -12.5172,
-       "dexLiquidityUsd": 240131.16333888483
+       "marketCapUsd": 219491128,
+       "r7d": -3.0678,
+       "r30d": -16.646,
+       "dexLiquidityUsd": 236538.7899045875
       },
       {
        "id": "virtual-protocol",
        "symbol": "virtual",
        "name": "Virtuals Protocol",
-       "marketCapUsd": 196230335,
-       "r7d": 12.8429,
-       "r30d": -15.6581,
-       "dexLiquidityUsd": 1446751.9997829562
+       "marketCapUsd": 192314587,
+       "r7d": 12.0315,
+       "r30d": -20.1284,
+       "dexLiquidityUsd": 1440500.3012527537
       },
       {
        "id": "aethir",
        "symbol": "ath",
        "name": "Aethir",
-       "marketCapUsd": 51439588,
-       "r7d": -3.2444,
-       "r30d": -25.3631,
-       "dexLiquidityUsd": 5225.371348231195
+       "marketCapUsd": 50991953,
+       "r7d": -3.2648,
+       "r30d": -28.6935,
+       "dexLiquidityUsd": 5215.731668102066
       },
       {
        "id": "zetachain",
        "symbol": "zeta",
        "name": "ZetaChain",
-       "marketCapUsd": 38127995,
-       "r7d": -9.2475,
-       "r30d": -15.3295,
-       "dexLiquidityUsd": 27569.277247164155
+       "marketCapUsd": 37082667,
+       "r7d": -12.5554,
+       "r30d": -20.4462,
+       "dexLiquidityUsd": 22873.04436458985
       }
      ],
      "flags": {
@@ -1276,96 +1267,96 @@
      "id": "depin",
      "label": "DePIN",
      "coinCount": 53,
-     "marketCapUsd": 1391532225.18,
+     "marketCapUsd": 1368618144.78,
      "windows": {
       "7d": {
        "n": 53,
-       "mcapNow": 1391532225.18,
-       "mcapThen": 1422969269.4295797,
-       "returnPct": -2.2092567228933713,
-       "breadthPct": 35.84905660377358,
+       "mcapNow": 1368618144.78,
+       "mcapThen": 1408369294.4954674,
+       "returnPct": -2.8224947725594807,
+       "breadthPct": 28.30188679245283,
        "topMover": {
         "id": "render-token",
         "symbol": "render",
         "name": "Render",
-        "deltaUsd": -14144081.141052723
+        "deltaUsd": -19464844.999013424
        },
-       "shareNowPct": 2.3374655254253534,
-       "shareThenPct": 2.4339460234913677,
-       "shareChangePp": -0.09648049806601433,
-       "vsSolPp": -4.483756722893373
+       "shareNowPct": 2.331502006581301,
+       "shareThenPct": 2.429303774362579,
+       "shareChangePp": -0.09780176778127814,
+       "vsSolPp": -3.5893947725594733
       },
       "30d": {
        "n": 53,
-       "mcapNow": 1391532225.18,
-       "mcapThen": 1583761921.6751337,
-       "returnPct": -12.13753745839612,
-       "breadthPct": 20.754716981132077,
+       "mcapNow": 1368618144.78,
+       "mcapThen": 1619094637.9353826,
+       "returnPct": -15.470157660134198,
+       "breadthPct": 16.9811320754717,
        "topMover": {
         "id": "render-token",
         "symbol": "render",
         "name": "Render",
-        "deltaUsd": -90950791.27874291
+        "deltaUsd": -115317482.29407692
        },
-       "shareNowPct": 2.341775109724238,
-       "shareThenPct": 2.522063208644329,
-       "shareChangePp": -0.18028809892009123,
-       "vsSolPp": -2.7573374583961243
+       "shareNowPct": 2.3356510866732396,
+       "shareThenPct": 2.5075535323152742,
+       "shareChangePp": -0.1719024456420346,
+       "vsSolPp": 0.7242423398657998
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 2642818.4590880983,
-      "dexVolume24hUsd": 1110753.761869836,
-      "depthBps": 19.372469696087403,
-      "turnover": 0.4202913590414002
+      "dexLiquidityUsd": 2608658.964940462,
+      "dexVolume24hUsd": 1154602.1440583246,
+      "depthBps": 19.439304288200567,
+      "turnover": 0.442603713086228
      },
      "topCoins": [
       {
        "id": "render-token",
        "symbol": "render",
        "name": "Render",
-       "marketCapUsd": 580020218,
-       "r7d": -2.3805,
-       "r30d": -13.5551,
-       "dexLiquidityUsd": 374442.6862737343
+       "marketCapUsd": 569433137,
+       "r7d": -3.3053,
+       "r30d": -16.8408,
+       "dexLiquidityUsd": 364112.97015803994
       },
       {
        "id": "grass",
        "symbol": "grass",
        "name": "Grass",
-       "marketCapUsd": 222917097,
-       "r7d": -3.1362,
-       "r30d": -12.5172,
-       "dexLiquidityUsd": 240131.16333888483
+       "marketCapUsd": 219491128,
+       "r7d": -3.0678,
+       "r30d": -16.646,
+       "dexLiquidityUsd": 236538.7899045875
       },
       {
        "id": "zebec-network",
        "symbol": "zbcn",
        "name": "Zebec Network",
-       "marketCapUsd": 145453359,
-       "r7d": 9.4872,
-       "r30d": -5.0607,
-       "dexLiquidityUsd": 137954.3850971909
+       "marketCapUsd": 143705187,
+       "r7d": 10.5859,
+       "r30d": -9.7628,
+       "dexLiquidityUsd": 138076.12971745877
       },
       {
        "id": "geodnet",
        "symbol": "geod",
        "name": "Geodnet",
-       "marketCapUsd": 141475206,
-       "r7d": -0.9721,
-       "r30d": 6.8792,
-       "dexLiquidityUsd": 412819.9717097502
+       "marketCapUsd": 139603423,
+       "r7d": -2.5481,
+       "r30d": 2.5283,
+       "dexLiquidityUsd": 404022.65608257806
       },
       {
        "id": "aethir",
        "symbol": "ath",
        "name": "Aethir",
-       "marketCapUsd": 51439588,
-       "r7d": -3.2444,
-       "r30d": -25.3631,
-       "dexLiquidityUsd": 5225.371348231195
+       "marketCapUsd": 50991953,
+       "r7d": -3.2648,
+       "r30d": -28.6935,
+       "dexLiquidityUsd": 5215.731668102066
       }
      ],
      "flags": {
@@ -1387,60 +1378,60 @@
      "id": "real-world-assets-rwa",
      "label": "RWA",
      "coinCount": 193,
-     "marketCapUsd": 20788267355,
+     "marketCapUsd": 20412788302,
      "windows": {
       "7d": {
        "n": 192,
-       "mcapNow": 20558992129,
-       "mcapThen": 19997318671.368423,
-       "returnPct": 2.808743846422601,
-       "breadthPct": 70.3125,
+       "mcapNow": 20403200109,
+       "mcapThen": 19859670882.451977,
+       "returnPct": 2.7368491137901296,
+       "breadthPct": 72.39583333333334,
        "topMover": {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
-        "deltaUsd": 424309780.99470043
+        "deltaUsd": 425178438.25590706
        },
-       "shareNowPct": 34.534547220286235,
-       "shareThenPct": 34.20481053689794,
-       "shareChangePp": 0.32973668338829754,
-       "vsSolPp": 0.5342438464225996
+       "shareNowPct": 34.75776072109582,
+       "shareThenPct": 34.25605316794591,
+       "shareChangePp": 0.5017075531499131,
+       "vsSolPp": 1.969949113790137
       },
       "30d": {
        "n": 192,
-       "mcapNow": 20558992129,
-       "mcapThen": 20590881602.13185,
-       "returnPct": -0.1548718201971,
-       "breadthPct": 75,
+       "mcapNow": 20403200109,
+       "mcapThen": 20939084690.053432,
+       "returnPct": -2.559255043788955,
+       "breadthPct": 74.47916666666666,
        "topMover": {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
-        "deltaUsd": -168780979.88661194
+        "deltaUsd": -568598860.734992
        },
-       "shareNowPct": 34.59821855184204,
-       "shareThenPct": 32.78996938337838,
-       "shareChangePp": 1.8082491684636608,
-       "vsSolPp": 9.225328179802895
+       "shareNowPct": 34.81961472449843,
+       "shareThenPct": 32.429157967532994,
+       "shareChangePp": 2.3904567569654347,
+       "vsSolPp": 13.635144956211043
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 9799176.990321215,
-      "dexVolume24hUsd": 7398290.064863139,
-      "depthBps": 5.371795939500554,
-      "turnover": 0.7549909622175958
+      "dexLiquidityUsd": 10623883.117267216,
+      "dexVolume24hUsd": 8818902.080581062,
+      "depthBps": 5.90913053380272,
+      "turnover": 0.8301015723947036
      },
      "topCoins": [
       {
        "id": "chainlink",
        "symbol": "link",
        "name": "Chainlink",
-       "marketCapUsd": 6107004693,
-       "r7d": 7.4667,
-       "r30d": -2.6894,
-       "dexLiquidityUsd": 72522.11939650595
+       "marketCapUsd": 5994934104,
+       "r7d": 7.6337,
+       "r30d": -8.663,
+       "dexLiquidityUsd": 70359.65399135093
       },
       {
        "id": "hashnote-usyc",
@@ -1464,19 +1455,19 @@
        "id": "ondo-us-dollar-yield",
        "symbol": "usdy",
        "name": "Ondo US Dollar Yield",
-       "marketCapUsd": 2380507173,
-       "r7d": 0.0312,
-       "r30d": 0.3017,
-       "dexLiquidityUsd": 674492.3128401196
+       "marketCapUsd": 2380329147,
+       "r7d": 0.068,
+       "r30d": 0.3179,
+       "dexLiquidityUsd": 679599.9016099267
       },
       {
        "id": "pax-gold",
        "symbol": "paxg",
        "name": "PAX Gold",
-       "marketCapUsd": 1581467344,
-       "r7d": -1.556,
-       "r30d": 3.5776,
-       "dexLiquidityUsd": 175570.44779213396
+       "marketCapUsd": 1577581338,
+       "r7d": -1.5924,
+       "r30d": 2.4943,
+       "dexLiquidityUsd": 175597.80644479964
       }
      ],
      "flags": {
@@ -1502,96 +1493,96 @@
      "id": "decentralized-finance-defi",
      "label": "DeFi",
      "coinCount": 68,
-     "marketCapUsd": 16809930485,
+     "marketCapUsd": 16478244934,
      "windows": {
       "7d": {
        "n": 68,
-       "mcapNow": 16809930485,
-       "mcapThen": 15902587779.934141,
-       "returnPct": 5.705629282617397,
+       "mcapNow": 16478244934,
+       "mcapThen": 15673014087.173584,
+       "returnPct": 5.137689804575607,
        "breadthPct": 47.05882352941176,
        "topMover": {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
-        "deltaUsd": 424309780.99470043
+        "deltaUsd": 425178438.25590706
        },
-       "shareNowPct": 28.236955122186647,
-       "shareThenPct": 27.200896830125547,
-       "shareChangePp": 1.0360582920610995,
-       "vsSolPp": 3.4311292826173956
+       "shareNowPct": 28.071424652005373,
+       "shareThenPct": 27.03446633380943,
+       "shareChangePp": 1.0369583181959428,
+       "vsSolPp": 4.370789804575614
       },
       "30d": {
        "n": 68,
-       "mcapNow": 16809930485,
-       "mcapThen": 16828708536.434029,
-       "returnPct": -0.11158343727549758,
-       "breadthPct": 33.82352941176471,
+       "mcapNow": 16478244934,
+       "mcapThen": 17431996748.59682,
+       "returnPct": -5.471271182250492,
+       "breadthPct": 27.941176470588236,
        "topMover": {
-        "id": "ethena",
-        "symbol": "ena",
-        "name": "Ethena",
-        "deltaUsd": 445819602.7266948
+        "id": "chainlink",
+        "symbol": "link",
+        "name": "Chainlink",
+        "deltaUsd": -568598860.734992
        },
-       "shareNowPct": 28.28901558558995,
-       "shareThenPct": 26.798893235068615,
-       "shareChangePp": 1.490122350521336,
-       "vsSolPp": 9.268616562724498
+       "shareNowPct": 28.121379826329573,
+       "shareThenPct": 26.997597297951675,
+       "shareChangePp": 1.1237825283778982,
+       "vsSolPp": 10.723128817749506
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 35105887.73235454,
-      "dexVolume24hUsd": 14984114.119799858,
-      "depthBps": 22.861731338430456,
-      "turnover": 0.42682624162755733
+      "dexLiquidityUsd": 34565835.816749595,
+      "dexVolume24hUsd": 13222964.383423202,
+      "depthBps": 23.00400449920268,
+      "turnover": 0.38254432652879
      },
      "topCoins": [
       {
        "id": "chainlink",
        "symbol": "link",
        "name": "Chainlink",
-       "marketCapUsd": 6107004693,
-       "r7d": 7.4667,
-       "r30d": -2.6894,
-       "dexLiquidityUsd": 72522.11939650595
+       "marketCapUsd": 5994934104,
+       "r7d": 7.6337,
+       "r30d": -8.663,
+       "dexLiquidityUsd": 70359.65399135093
       },
       {
        "id": "ethena",
        "symbol": "ena",
        "name": "Ethena",
-       "marketCapUsd": 1676702422,
-       "r7d": 20.7202,
-       "r30d": 36.2195,
-       "dexLiquidityUsd": 88642.8927045394
+       "marketCapUsd": 1653535003,
+       "r7d": 18.2672,
+       "r30d": 27.9228,
+       "dexLiquidityUsd": 89629.10388570506
       },
       {
        "id": "aave",
        "symbol": "aave",
        "name": "Aave",
-       "marketCapUsd": 1449228756,
-       "r7d": 3.6875,
-       "r30d": 2.1179,
-       "dexLiquidityUsd": 66781.45507194725
+       "marketCapUsd": 1426305040,
+       "r7d": 3.6173,
+       "r30d": -6.762,
+       "dexLiquidityUsd": 67336.00570192962
       },
       {
        "id": "pump-fun",
        "symbol": "pump",
        "name": "Pump.fun",
-       "marketCapUsd": 963856206,
-       "r7d": 13.3323,
-       "r30d": 26.421,
-       "dexLiquidityUsd": 15007555.423711834
+       "marketCapUsd": 938506117,
+       "r7d": 9.9156,
+       "r30d": 16.6162,
+       "dexLiquidityUsd": 14664944.502330603
       },
       {
-       "id": "jupiter-exchange-solana",
-       "symbol": "jup",
-       "name": "Jupiter",
-       "marketCapUsd": 656815962,
-       "r7d": -4.1077,
-       "r30d": -8.2239,
-       "dexLiquidityUsd": 3196919.0004954017
+       "id": "syrupusdc",
+       "symbol": "syrupusdc",
+       "name": "syrupUSDC",
+       "marketCapUsd": 646820423,
+       "r7d": 0.0958,
+       "r30d": 0.5102,
+       "dexLiquidityUsd": 2001083.343555333
       }
      ],
      "flags": {
@@ -1608,69 +1599,69 @@
      "id": "payment-solutions",
      "label": "Payments",
      "coinCount": 20,
-     "marketCapUsd": 321229546.24999994,
+     "marketCapUsd": 318987525.66999996,
      "windows": {
       "7d": {
        "n": 20,
-       "mcapNow": 321229546.24999994,
-       "mcapThen": 309105403.658952,
-       "returnPct": 3.9223327860113955,
-       "breadthPct": 50,
+       "mcapNow": 318987525.66999996,
+       "mcapThen": 306144297.4818946,
+       "returnPct": 4.195155125783412,
+       "breadthPct": 45,
        "topMover": {
         "id": "zebec-network",
         "symbol": "zbcn",
         "name": "Zebec Network",
-        "deltaUsd": 12603711.73529692
+        "deltaUsd": 13756263.131767243
        },
-       "shareNowPct": 0.5395943956743631,
-       "shareThenPct": 0.5287154714008618,
-       "shareChangePp": 0.010878924273501234,
-       "vsSolPp": 1.647832786011394
+       "shareNowPct": 0.5434094667023132,
+       "shareThenPct": 0.528069946056851,
+       "shareChangePp": 0.015339520645462179,
+       "vsSolPp": 3.4282551257834193
       },
       "30d": {
        "n": 20,
-       "mcapNow": 321229546.24999994,
-       "mcapThen": 326374405.0109863,
-       "returnPct": -1.5763671053841355,
+       "mcapNow": 318987525.66999996,
+       "mcapThen": 333223400.8479921,
+       "returnPct": -4.272171504691591,
        "breadthPct": 10,
        "topMover": {
         "id": "ozapay",
         "symbol": "oza",
         "name": "Ozapay",
-        "deltaUsd": 23296444.6562611
+        "deltaUsd": 19481389.583965197
        },
-       "shareNowPct": 0.5405892456561361,
-       "shareThenPct": 0.5197352378890168,
-       "shareChangePp": 0.02085400776711932,
-       "vsSolPp": 7.8038328946158595
+       "shareNowPct": 0.54437650400003,
+       "shareThenPct": 0.5160757723909148,
+       "shareChangePp": 0.02830073160911517,
+       "vsSolPp": 11.922228495308406
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 2611038.5261045694,
-      "dexVolume24hUsd": 200222.6864567459,
-      "depthBps": 81.28535066724744,
-      "turnover": 0.07668316053362101
+      "dexLiquidityUsd": 2662998.7829402317,
+      "dexVolume24hUsd": 340688.0794023365,
+      "depthBps": 83.48564131487733,
+      "turnover": 0.12793399741106187
      },
      "topCoins": [
       {
        "id": "zebec-network",
        "symbol": "zbcn",
        "name": "Zebec Network",
-       "marketCapUsd": 145453359,
-       "r7d": 9.4872,
-       "r30d": -5.0607,
-       "dexLiquidityUsd": 137954.3850971909
+       "marketCapUsd": 143705187,
+       "r7d": 10.5859,
+       "r30d": -9.7628,
+       "dexLiquidityUsd": 138076.12971745877
       },
       {
        "id": "ozapay",
        "symbol": "oza",
        "name": "Ozapay",
-       "marketCapUsd": 93261831,
-       "r7d": 8.8058,
-       "r30d": 33.2971,
-       "dexLiquidityUsd": 23485.27416534423
+       "marketCapUsd": 90990572,
+       "r7d": 6.2824,
+       "r30d": 27.2432,
+       "dexLiquidityUsd": 23262.881295433745
       },
       {
        "id": "swop-2",
@@ -1685,19 +1676,19 @@
        "id": "credible-finance",
        "symbol": "cred",
        "name": "Credible Finance",
-       "marketCapUsd": 14632077,
-       "r7d": -2.6056,
-       "r30d": -3.2032,
-       "dexLiquidityUsd": 1420556.8582526606
+       "marketCapUsd": 15244962,
+       "r7d": 1.3919,
+       "r30d": 10.1076,
+       "dexLiquidityUsd": 1457822.990587298
       },
       {
        "id": "huma-finance",
        "symbol": "huma",
        "name": "Huma Finance",
-       "marketCapUsd": 8470055,
-       "r7d": -2.511,
-       "r30d": -42.5599,
-       "dexLiquidityUsd": 220290.25101944467
+       "marketCapUsd": 9833449,
+       "r7d": 12.617,
+       "r30d": -34.8969,
+       "dexLiquidityUsd": 235354.16106771253
       }
      ],
      "flags": {
@@ -1709,96 +1700,96 @@
      "id": "gaming",
      "label": "Gaming",
      "coinCount": 112,
-     "marketCapUsd": 677723099.45,
+     "marketCapUsd": 670156514.3500001,
      "windows": {
       "7d": {
        "n": 112,
-       "mcapNow": 677723099.45,
-       "mcapThen": 704043772.087531,
-       "returnPct": -3.738499462822975,
-       "breadthPct": 50,
+       "mcapNow": 670156514.3500001,
+       "mcapThen": 701328810.1731839,
+       "returnPct": -4.444747652030179,
+       "breadthPct": 41.07142857142857,
        "topMover": {
         "id": "gala",
         "symbol": "gala",
         "name": "GALA",
-        "deltaUsd": -11249328.604745477
+        "deltaUsd": -11107901.256080844
        },
-       "shareNowPct": 1.138424502202151,
-       "shareThenPct": 1.204245640612629,
-       "shareChangePp": -0.06582113841047788,
-       "vsSolPp": -6.012999462822977
+       "shareNowPct": 1.1416414899144252,
+       "shareThenPct": 1.209725838444439,
+       "shareChangePp": -0.06808434853001377,
+       "vsSolPp": -5.211647652030171
       },
       "30d": {
-       "n": 111,
-       "mcapNow": 672287031.45,
-       "mcapThen": 735404823.4205806,
-       "returnPct": -8.58272749381782,
-       "breadthPct": 22.52252252252252,
+       "n": 112,
+       "mcapNow": 670156514.3500001,
+       "mcapThen": 748769974.6016378,
+       "returnPct": -10.49901343780001,
+       "breadthPct": 20.535714285714285,
        "topMover": {
         "id": "apecoin",
         "symbol": "ape",
         "name": "ApeCoin",
-        "deltaUsd": -17711631.804818958
+        "deltaUsd": -20572427.155803755
        },
-       "shareNowPct": 1.1313751908521976,
-       "shareThenPct": 1.1710961245026545,
-       "shareChangePp": -0.039720933650456924,
-       "vsSolPp": 0.7974725061821744
+       "shareNowPct": 1.1436731252999253,
+       "shareThenPct": 1.1596485781079393,
+       "shareChangePp": -0.015975452808014046,
+       "vsSolPp": 5.695386562199989
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 2531720.0631664447,
-      "dexVolume24hUsd": 1255711.332758367,
-      "depthBps": 42.21705886242742,
-      "turnover": 0.4959913819175718
+      "dexLiquidityUsd": 2499324.4687478463,
+      "dexVolume24hUsd": 1281371.2872954814,
+      "depthBps": 42.112325420278786,
+      "turnover": 0.5126870493679616
      },
      "topCoins": [
       {
        "id": "geodnet",
        "symbol": "geod",
        "name": "Geodnet",
-       "marketCapUsd": 141475206,
-       "r7d": -0.9721,
-       "r30d": 6.8792,
-       "dexLiquidityUsd": 412819.9717097502
+       "marketCapUsd": 139603423,
+       "r7d": -2.5481,
+       "r30d": 2.5283,
+       "dexLiquidityUsd": 404022.65608257806
       },
       {
        "id": "gmt-token",
        "symbol": "gomining",
        "name": "GoMining Token",
-       "marketCapUsd": 128859803,
-       "r7d": -5.2642,
-       "r30d": -7.2273,
+       "marketCapUsd": 127607473,
+       "r7d": -5.9501,
+       "r30d": -7.5628,
        "dexLiquidityUsd": 1874.6163282056027
       },
       {
        "id": "apecoin",
        "symbol": "ape",
        "name": "ApeCoin",
-       "marketCapUsd": 51178418,
-       "r7d": 3.6705,
-       "r30d": -25.71,
-       "dexLiquidityUsd": 118275.24827399083
+       "marketCapUsd": 49712599,
+       "r7d": 1.6901,
+       "r30d": -29.27,
+       "dexLiquidityUsd": 118289.00443798477
       },
       {
        "id": "gala",
        "symbol": "gala",
        "name": "GALA",
-       "marketCapUsd": 47576842,
-       "r7d": -19.123,
-       "r30d": -23.3714,
-       "dexLiquidityUsd": 774.9152087883825
+       "marketCapUsd": 47091004,
+       "r7d": -19.0861,
+       "r30d": -26.3274,
+       "dexLiquidityUsd": 735.1321650179724
       },
       {
        "id": "baby-doge-coin",
        "symbol": "babydoge",
        "name": "Baby Doge Coin",
-       "marketCapUsd": 39522358,
-       "r7d": 0.6834,
-       "r30d": -4.8575,
-       "dexLiquidityUsd": 96426.6305769478
+       "marketCapUsd": 38698375,
+       "r7d": -0.3316,
+       "r30d": -9.8668,
+       "dexLiquidityUsd": 94277.3158474203
       }
      ],
      "flags": {
@@ -1807,6 +1798,10 @@
        {
         "code": "rotation-out",
         "text": "Losing share, most coins down"
+       },
+       {
+        "code": "thin-liquidity",
+        "text": "Outperforming SOL on thinner-than-median DEX liquidity"
        }
       ]
      }
@@ -1815,96 +1810,96 @@
      "id": "solana-meme-coins",
      "label": "Memes",
      "coinCount": 498,
-     "marketCapUsd": 1718693257,
+     "marketCapUsd": 1681863432,
      "windows": {
       "7d": {
        "n": 493,
-       "mcapNow": 1717609018,
-       "mcapThen": 1681038479.4839435,
-       "returnPct": 2.1754730163751734,
-       "breadthPct": 57.40365111561866,
+       "mcapNow": 1680611085,
+       "mcapThen": 1690100664.9124634,
+       "returnPct": -0.5614801597013108,
+       "breadthPct": 53.34685598377283,
        "topMover": {
         "id": "useless-3",
         "symbol": "useless",
         "name": "Useless Coin",
-        "deltaUsd": 45444701.10581522
+        "deltaUsd": 37891755.80284609
        },
-       "shareNowPct": 2.8852022203189427,
-       "shareThenPct": 2.8753656248079666,
-       "shareChangePp": 0.009836595510976043,
-       "vsSolPp": -0.09902698362482809
+       "shareNowPct": 2.862995885232938,
+       "shareThenPct": 2.9152637311617884,
+       "shareChangePp": -0.05226784592885059,
+       "vsSolPp": -1.3283801597013034
       },
       "30d": {
-       "n": 477,
-       "mcapNow": 1710762398,
-       "mcapThen": 1764971804.1152542,
-       "returnPct": -3.071403519810234,
-       "breadthPct": 34.59119496855346,
+       "n": 478,
+       "mcapNow": 1673963262,
+       "mcapThen": 1827726017.574589,
+       "returnPct": -8.412790215605382,
+       "breadthPct": 26.15062761506276,
        "topMover": {
-        "id": "useless-3",
-        "symbol": "useless",
-        "name": "Useless Coin",
-        "deltaUsd": 53992695.023006484
+        "id": "pudgy-penguins",
+        "symbol": "pengu",
+        "name": "Pudgy Penguins",
+        "deltaUsd": -62548555.46585417
        },
-       "shareNowPct": 2.8789996593649345,
-       "shareThenPct": 2.8106310617352794,
-       "shareChangePp": 0.06836859762965508,
-       "vsSolPp": 6.308796480189761
+       "shareNowPct": 2.8567457817606714,
+       "shareThenPct": 2.830668896117115,
+       "shareChangePp": 0.02607688564355648,
+       "vsSolPp": 7.781609784394616
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 33469736.25272781,
-      "dexVolume24hUsd": 10058078.876565428,
-      "depthBps": 263.5026068712608,
-      "turnover": 0.30051264224544605
+      "dexLiquidityUsd": 32853452.918974623,
+      "dexVolume24hUsd": 8903867.587909428,
+      "depthBps": 264.51663315657265,
+      "turnover": 0.2710177103718364
      },
      "topCoins": [
       {
        "id": "official-trump",
        "symbol": "trump",
        "name": "Official Trump",
-       "marketCapUsd": 272890965,
-       "r7d": -3.0697,
-       "r30d": -9.4562,
-       "dexLiquidityUsd": 4279365.661548665
+       "marketCapUsd": 271550222,
+       "r7d": -11.271,
+       "r30d": -13.8826,
+       "dexLiquidityUsd": 4278747.011210142
       },
       {
        "id": "pudgy-penguins",
        "symbol": "pengu",
        "name": "Pudgy Penguins",
-       "marketCapUsd": 205537049,
-       "r7d": 1.3932,
-       "r30d": -19.3575,
-       "dexLiquidityUsd": 2232251.4747601985
+       "marketCapUsd": 200353290,
+       "r7d": -0.0634,
+       "r30d": -23.7916,
+       "dexLiquidityUsd": 2176093.688597
       },
       {
        "id": "bonk",
        "symbol": "bonk",
        "name": "Bonk",
-       "marketCapUsd": 174846722,
-       "r7d": 4.2635,
-       "r30d": 0.2085,
-       "dexLiquidityUsd": 1270546.8924847783
+       "marketCapUsd": 169458637,
+       "r7d": 2.9246,
+       "r30d": -4.2737,
+       "dexLiquidityUsd": 1265876.1442169729
       },
       {
        "id": "useless-3",
        "symbol": "useless",
        "name": "Useless Coin",
-       "marketCapUsd": 125277991,
-       "r7d": 56.9245,
-       "r30d": 75.7417,
-       "dexLiquidityUsd": 2464417.067035016
+       "marketCapUsd": 118667017,
+       "r7d": 46.9101,
+       "r30d": 54.5096,
+       "dexLiquidityUsd": 2424432.0141597637
       },
       {
        "id": "dogwifcoin",
        "symbol": "wif",
        "name": "dogwifhat",
-       "marketCapUsd": 112269441,
-       "r7d": -2.1582,
-       "r30d": -0.0334,
-       "dexLiquidityUsd": 2347395.721502995
+       "marketCapUsd": 108673969,
+       "r7d": -3.7618,
+       "r30d": -7.0252,
+       "dexLiquidityUsd": 2292917.1386215985
       }
      ],
      "flags": {
@@ -1916,13 +1911,13 @@
      "id": "liquid-staked-sol",
      "label": "Liquid staked SOL",
      "coinCount": 27,
-     "marketCapUsd": 2612528177.66,
+     "marketCapUsd": 2564205240.66,
      "windows": {
       "7d": {
        "n": 27,
-       "mcapNow": 2612528177.66,
-       "mcapThen": 2597718777.8832736,
-       "returnPct": 0.5700924943381924,
+       "mcapNow": 2564205240.66,
+       "mcapThen": 2578317543.7382,
+       "returnPct": -0.5473454234709796,
        "breadthPct": 81.48148148148148,
        "topMover": {
         "id": "drift-staked-sol",
@@ -1930,55 +1925,55 @@
         "name": "Drift Staked SOL",
         "deltaUsd": -18629039.98173392
        },
-       "shareNowPct": 4.388467934109573,
-       "shareThenPct": 4.443319631289303,
-       "shareChangePp": -0.05485169717973015,
-       "vsSolPp": -1.704407505661809
+       "shareNowPct": 4.368237909666242,
+       "shareThenPct": 4.4473538048500965,
+       "shareChangePp": -0.07911589518385487,
+       "vsSolPp": -1.3142454234709722
       },
       "30d": {
        "n": 27,
-       "mcapNow": 2612528177.66,
-       "mcapThen": 2848817185.7748947,
-       "returnPct": -8.29428470506165,
+       "mcapNow": 2564205240.66,
+       "mcapThen": 2973922906.2799354,
+       "returnPct": -13.777010317071369,
        "breadthPct": 0,
        "topMover": {
         "id": "jito-staked-sol",
         "symbol": "jitosol",
         "name": "Jito Staked SOL",
-        "deltaUsd": -57825087.026748896
+        "deltaUsd": -105743829.13573182
        },
-       "shareNowPct": 4.39655895076812,
-       "shareThenPct": 4.536601691242282,
-       "shareChangePp": -0.1400427404741622,
-       "vsSolPp": 1.0859152949383457
+       "shareNowPct": 4.376011511789116,
+       "shareThenPct": 4.605827672917767,
+       "shareChangePp": -0.22981616112865133,
+       "vsSolPp": 2.417389682928629
       }
      },
      "onchain": {
       "probed": 15,
       "covered": 15,
-      "dexLiquidityUsd": 11319370.443323601,
-      "dexVolume24hUsd": 5674243.531614839,
-      "depthBps": 44.045891640417956,
-      "turnover": 0.5012861413120042
+      "dexLiquidityUsd": 11662559.194526695,
+      "dexVolume24hUsd": 6518284.442971017,
+      "depthBps": 46.24110663842139,
+      "turnover": 0.5589068689169084
      },
      "topCoins": [
       {
        "id": "jito-staked-sol",
        "symbol": "jitosol",
        "name": "Jito Staked SOL",
-       "marketCapUsd": 574820665,
-       "r7d": 2.3244,
-       "r30d": -9.1402,
-       "dexLiquidityUsd": 4406673.177448269
+       "marketCapUsd": 561586499,
+       "r7d": 0.9257,
+       "r30d": -15.8458,
+       "dexLiquidityUsd": 4348603.2684600325
       },
       {
        "id": "binance-staked-sol",
        "symbol": "bnsol",
        "name": "Binance Staked SOL",
-       "marketCapUsd": 508778000,
-       "r7d": 2.3477,
-       "r30d": -8.9307,
-       "dexLiquidityUsd": 170432.50357450303
+       "marketCapUsd": 497113548,
+       "r7d": 0.9883,
+       "r30d": -15.5293,
+       "dexLiquidityUsd": 170426.31533149764
       },
       {
        "id": "drift-staked-sol",
@@ -1993,10 +1988,10 @@
        "id": "jupiter-staked-sol",
        "symbol": "jupsol",
        "name": "Jupiter Staked SOL",
-       "marketCapUsd": 285286204,
-       "r7d": 2.4118,
-       "r30d": -8.9291,
-       "dexLiquidityUsd": 1291844.4957152077
+       "marketCapUsd": 278430859,
+       "r7d": 1.0398,
+       "r30d": -15.7067,
+       "dexLiquidityUsd": 1263155.2416095922
       },
       {
        "id": "dfdv-staked-sol",
@@ -2019,19 +2014,19 @@
      }
     }
    ],
-   "medianDepthBps": 44.045891640417956,
+   "medianDepthBps": 46.24110663842139,
    "notes": {
     "7d": [
-     "Solana narratives, last 7d: DeFi gained the most share of Solana token market cap (+1.04 pp), while DePIN lost the most (-0.10 pp). SOL itself moved +2.3%.",
+     "Solana narratives, last 7d: DeFi gained the most share of Solana token market cap (+1.04 pp), while DePIN lost the most (-0.10 pp). SOL itself moved +0.8%.",
      "DeFi: 47% of its 68 coins rose. The biggest contributor was LINK."
     ],
     "30d": [
-     "Solana narratives, last 30d: RWA gained the most share of Solana token market cap (+1.81 pp), while AI (broad) lost the most (-0.21 pp). SOL itself moved -9.4%.",
-     "RWA: 75% of its 192 coins rose. The biggest contributor was LINK.",
-     "Watch: RWA, DeFi outperformed SOL, but their tokens have less DEX liquidity per dollar of market cap than the median sector."
+     "Solana narratives, last 30d: RWA gained the most share of Solana token market cap (+2.39 pp), while Liquid staked SOL lost the most (-0.23 pp). SOL itself moved -16.2%.",
+     "RWA: 74% of its 192 coins rose. The biggest contributor was LINK.",
+     "Watch: RWA, DeFi, Gaming outperformed SOL, but their tokens have less DEX liquidity per dollar of market cap than the median sector."
     ]
    },
-   "universeSize": 1248
+   "universeSize": 1249
   }
  }
 }
